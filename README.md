@@ -1,54 +1,177 @@
-# SC-HBS — research implementation and experimental artifact
+# SC-HBS — Stateful Threshold Hash-Based Signatures
 
-**Implementation release: v0.8. Manuscript: v0.70, _Preprocessing and Interaction in Stateful Threshold Hash-Based Signatures_.**
+Research implementation and reproducibility artifact accompanying the paper:
 
-This repository provides the single current Rust implementation of SC-HBS (coded, one round) and SC-HBS-R2 (randomized, two rounds), local research reproductions of the ASPEN explicit-share, Haystack, PRAWNS-Hash and indexed PRAWNS representations, and the scripts and data supporting the paper. All commands below are run from this directory. The manuscript is unchanged.
+**One Round or Two? — Stateful Threshold Hash-Based Signatures from Symmetric Primitives**  
+Anis Bkakria, IRT SystemX, France.
 
-## 1. Install and build
+This repository contains a single Rust workspace implementing two threshold signing constructions with native LMS verification:
 
-Target environment: Linux x86-64, a trusted Rust/Cargo toolchain supporting edition 2024, OpenSSL 3.x (`libcrypto`), SQLite 3, Python 3 and GNU time. The workspace uses no external Cargo crates. On Ubuntu/Debian:
+- **SC-HBS:** one-round signing with a public randomizer and authenticated coded contributions.
+- **SC-HBS-R2:** two-round signing with authorization receipts and a hidden prescribed randomizer.
 
-```sh
+The artifact also includes workload-matched research implementations of ASPEN (explicit-share), Haystack, PRAWNS-Hash and indexed PRAWNS, public test vectors, benchmark scripts, archived measurements, and generators for the paper's tables and analytical results.
+
+## 1. Installation
+
+The supported environment is Linux x86-64, a trusted Rust/Cargo toolchain supporting Rust edition 2024, OpenSSL 3.x, SQLite 3, Python 3 and GNU time. The Rust workspace has no external Cargo crate dependencies.
+
+On Debian or Ubuntu:
+
+```bash
 sudo apt update
 sudo apt install build-essential pkg-config libssl-dev libsqlite3-dev python3 time
 ```
 
-Install a trusted Rust toolchain using the official instructions at https://rustup.rs/ (or your institution's verified compiler distribution), and make `cargo` and `rustc` available on PATH. The original measurements used the supplied toolchain recorded in `experimental-evidence/environment-new.txt`; its official authenticity was not independently verified. This artifact does not distribute that compiler or any prebuilt binaries. The original logs are retained for provenance, not as instructions to install that archive.
+Install Rust through the [official instructions](https://rustup.rs/) or a verified institutional distribution. Use a trusted compiler; the authenticity of the compiler distribution used for the archived measurements was not independently verified. The artifact does not ship a compiler or prebuilt executables.
 
-```sh
+```bash
+git clone https://github.com/nserser/SC-HBS.git
+cd SC-HBS
 rustc --version
 cargo --version
 cargo build --offline --locked --release --workspace
 ```
 
-For the analytical storage figure only, install Matplotlib (e.g. `sudo apt install python3-matplotlib` on Ubuntu/Debian, or install it in a Python virtual environment). All table and numerical-text regeneration uses the Python standard library. The release executables are `target/release/schbs-coded`, `target/release/schbs-r2`, `target/release/baseline-disk`, and the other workspace tools. See `specification/` for the CLI and wire formats.
+All subsequent commands assume the repository root as the working directory. To generate the optional storage figure, also install Matplotlib:
 
-## 2. Run the implementation
+```bash
+sudo apt install python3-matplotlib
+```
 
-### Quick end-to-end demonstration (both schemes)
+## 2. Quick start
 
-```sh
+Run an end-to-end demonstration of both constructions with a 3-of-4 committee, an LMS tree of height 5, and one signing trial per construction:
+
+```bash
 python3 reproduce/run_paper.py smoke --out runs/smoke
 ```
 
-This builds v0.8 and runs the local 4-trustee, 3-of-4, height-5 workload for coded and R2, with one signing trial and independent public transcript/native LMS checks. It is a functionality smoke test, not a paper performance result. Always choose a **new output directory** for each invocation.
+The runner builds the workspace, provisions disposable keys, executes signing and public combination, and invokes independent Python checks of the public transcripts and native LMS signatures. This is a functionality check, not a performance benchmark.
 
-### Run the individual roles
+Use a new output directory for every run. Do not reuse, clone or reset trustee signing state.
 
-For individual local protocol workflows, use new disposable provisioning, copy the trusted manifest pin printed by the dealer and pass it to the evaluation harness:
+## 3. Reproduce the published tables and figure
 
-```sh
+The quickest way to reproduce the paper's numerical results is to regenerate them from the archived measurements, without collecting new timings or building Rust binaries:
+
+```bash
+python3 reproduce/regenerate.py --out reproduced/archived
+```
+
+To include the analytical storage figure:
+
+```bash
+python3 reproduce/regenerate.py --out reproduced/archived-with-figure --figure
+```
+
+The regeneration script produces 11 experimental LaTeX table bodies (five principal experimental results and six supplementary or extended outputs), three analytical text files and a SHA-256 manifest. It checks the generated table and analytical text against the archived outputs byte-for-byte. The optional PDF figure is regenerated from the original formulas; fonts and PDF metadata can affect its binary representation.
+
+Independently verify the 242 archived public signatures and altered-message rejection using the supplied Python verifier:
+
+```bash
+python3 experimental-evidence/verify_new.py .
+```
+
+The verifier is independent of the Rust implementation; it is not an external LMS product.
+
+The archived measurements retain their original software, hardware and configuration provenance in the evidence files and documentation. Regeneration reproduces the published numerical values; new experiments measure the current checkout and need not yield identical timings.
+
+## 4. Run the paper experiments
+
+### Complete experimental campaign
+
+The main runner executes the reference, fixed-quorum capacity and resident-network campaigns using the same Rust workspace. It records commands, toolchain details and backend selections, checks trial counts and failure reports, and preserves the archived data.
+
+Preview the commands without running the experiments:
+
+```bash
+python3 reproduce/run_paper.py all --out runs/full --dry-run
+```
+
+Run the complete campaign using the default reference arithmetic and direct direction evaluation:
+
+```bash
+python3 reproduce/run_paper.py all --out runs/full
+python3 reproduce/regenerate.py --runs runs/full --out reproduced/fresh --figure
+```
+
+Omit `--figure` if Matplotlib is unavailable. The fresh-data generator requires a completed `all` campaign with a valid `run-manifest.json`; separate campaigns are useful for inspecting individual results but cannot be directly substituted for that manifest.
+
+### Individual campaigns
+
+| Campaign | Command | Workload |
+| --- | --- | --- |
+| Reference timings | `python3 reproduce/run_paper.py reference --out runs/reference` | 8 trustees, height 5; 40 trustees, height 10; five trials per role mode; last-leaf reference at height 10. |
+| Fixed-quorum capacity | `python3 reproduce/run_paper.py capacity --out runs/capacity` | 8 trustees, threshold 6, 32 signing requests; height 5 for all compared profiles and height 10 for Haystack. |
+| Resident-network timings | `python3 reproduce/run_paper.py network --out runs/network` | 40 trustees, threshold 30, height 5; four link conditions and three observations per profile. |
+
+### Arithmetic and hashing configuration
+
+The paper runner selects the shared prefix SHA-256 backend. Coded dealer arithmetic can be accelerated on compatible hardware. For an AVX2/GFNI-capable CPU, the accelerated configuration used for the archived capacity and network campaigns is:
+
+```bash
+python3 reproduce/run_paper.py all --out runs/full-gfni \
+  --arithmetic gfni --direction factor
+python3 reproduce/regenerate.py --runs runs/full-gfni \
+  --out reproduced/fresh-gfni --figure
+```
+
+On a supported CPU without GFNI, portable batched arithmetic with factored directions is available:
+
+```bash
+python3 reproduce/run_paper.py all --out runs/full-portable \
+  --arithmetic portable --direction factor
+```
+
+The default reference/direct mode requires neither AVX2 nor GFNI. These choices affect coded dealer execution costs, not the intended wire-format outputs. Do not compare timings from different hardware or backend configurations as though they were matched measurements.
+
+### Interpreting results
+
+The archived experiments used a virtualized AMD EPYC 9V74 host with a four-CPU-equivalent quota and 4 GiB RAM. Run on an idle host and record hardware, software and worker settings when making comparisons. The full height-10 reference provisions 1,024 leaves and may require several GiB of free disk space, particularly for the explicit-share baseline. Haystack dealer execution uses one worker.
+
+The network experiment uses loopback TCP with per-link application-level delay and rate shaping and round barriers; it is not a physical WAN measurement. In the fixed-quorum height-5 experiment, Haystack's completion of two requests is an expected capacity outcome. The compared baselines are local research reproductions, not the original authors' binaries or security-equivalent instantiations.
+
+Fresh regeneration replaces the active experimental table inputs with the new observations in an isolated output directory. Extended sweep, earlier network and arithmetic-ablation tables continue to use archived evidence. Neither the runner nor the regeneration wrapper overwrites the original paper measurements. If a campaign fails, inspect its manifest and failure reports and use a new directory for the next run.
+
+## 5. Paper results and scripts
+
+The following mapping uses result descriptions and LaTeX labels rather than manuscript-specific table numbers.
+
+| Paper result | Experiment or calculation script | Generated output |
+| --- | --- | --- |
+| Reference role timings (`tab:exp-reference`) | `scripts/role_ablation.py`, `scripts/role_fixed_context.py` | `tables/reference.tex` |
+| Observed reference ranges (`tab:exp-ranges`) | Same reference campaign | `tables/range.tex` |
+| Fixed-quorum demand (`tab:exp-capacity`) | `scripts/matched_evaluate.py` | `tables/capacity.tex` |
+| Resident transport (`tab:exp-network`) | `scripts/paper_network.py` | `tables/network.tex` |
+| Transport variability (`tab:exp-net-range`) | Same network campaign | `tables/network-range.tex` |
+| Resource and BCH counts | `analysis/resource_counts.py` | `analysis/resource_counts.txt` |
+| Comparative work and indexed reads | `analysis/comparative_counts.py` | `analysis/comparative_counts.txt` |
+| Storage regimes and sensitivity | `analysis/positioning_counts.py --figures` | `analysis/positioning_counts.txt`, `figures/storage-regimes.pdf` |
+
+`reproduce/run_paper.py` orchestrates the experimental scripts. `reproduce/regenerate.py` invokes `experimental-evidence/generate_tables.py` and the analytical generators. Output paths in the table are relative to the selected regeneration directory.
+
+Archived inputs for reference timings are under `experimental-evidence/inherited/validation/role_initialization/reference/`; capacity inputs are under `experimental-evidence/new/fixed8-new-h5/` and `experimental-evidence/new/fixed8-new-h10/`; network inputs are under `experimental-evidence/new/network-h5/`. These are evidence directories, not separate implementations. Additional campaign commands and provenance are documented in [docs/EXPERIMENTS.md](docs/EXPERIMENTS.md).
+
+## 6. Run the individual protocol roles
+
+The following examples use disposable test setups and the trusted manifest pin printed by the dealer. Replace the placeholder with the actual 64 hexadecimal digits from the corresponding dealer invocation.
+
+**SC-HBS (one round)**
+
+```bash
 umask 077
 mkdir -p runs
 BIN=target/release/schbs-coded
 $BIN dealer runs/coded-setup 4 3 1 5 4 2
-# Replace the placeholder with the 64 hexadecimal digits printed by the dealer.
 PIN='REPLACE_WITH_TRUSTED_MANIFEST_PIN'
 python3 scripts/coded_evaluate.py "$BIN" runs/coded-setup "$PIN" runs/coded-demo \
   --leaf 0 --workers 2 --last-quorum --python
 ```
 
-```sh
+**SC-HBS-R2 (two rounds)**
+
+```bash
 umask 077
 mkdir -p runs
 BIN=target/release/schbs-r2
@@ -58,100 +181,46 @@ python3 scripts/r2_evaluate.py "$BIN" runs/r2-setup "$PIN" runs/r2-demo \
   --leaf 0 --workers 2 --python
 ```
 
-The coded harness executes signing and public combination; the R2 harness executes receipt issuance, preparation, opening and public combination. See `specification/coded.md` and `specification/r2.md` for the precise per-role commands. Manual dealer setups retain private test state; keep it private and delete disposable setups when finished. Do not copy, reset, clone or restore a trustee's state. The benchmark launchers provision fresh keys and remove their temporary setup directories during normal cleanup.
+The first harness executes signing and public combination; the second executes receipt issuance, preparation, opening and public combination. See [specification/coded.md](specification/coded.md) and [specification/r2.md](specification/r2.md) for role interfaces and encodings. Manual setups contain private test state; keep it private and delete disposable setups when finished.
 
-## 3. Regenerate the paper's results without running new experiments
+## 7. Validation
 
-```sh
-python3 reproduce/regenerate.py --out reproduced/archived
-# Include the storage-regime figure (requires matplotlib):
-python3 reproduce/regenerate.py --out reproduced/archived-with-figure --figure
-# Independently verify the 242 archived public signatures and altered-message rejection:
-python3 experimental-evidence/verify_new.py .
-```
-
-This recreates all 11 experimental LaTeX table bodies, including 5 used by v0.70 and 6 retained for extended/historical evidence, and all 3 analytical text outputs. It compares each regenerated text file byte-for-byte with the archived reference and writes a SHA-256 manifest. The optional figure is recreated from the same formulas; PDF metadata/fonts/library versions can change the binary file. No Rust build is necessary for these commands. The Python verifier is separate from the Rust implementation, not a third-party LMS product.
-
-**Important provenance distinction:** the full-capacity H10 reference and its variability were measured with v0.7; the H5 fixed-quorum demand and resident network campaigns were measured with v0.8. The original measurements retain those identities. This repository contains **only v0.8 executable implementation source**, not a second v0.7 workspace. Repeating the reference workload using the current implementation produces new v0.8 measurements, not the historical v0.7 timing data. Reproducibility of the published numbers means regenerating them from the preserved original raw measurements; new timing measurements will vary.
-
-## 4. Rerun experiments with v0.8
-
-The main runner uses one workspace for every campaign, forces the common prefix SHA-256 backend, records commands and backend selections, requires a fresh destination, and checks configuration failures and trial counts. Inspect the complete planned commands first:
-
-```sh
-python3 reproduce/run_paper.py all --out runs/full --dry-run
-```
-
-For a CPU-independent coded arithmetic selection (reference, direct directions; default):
-
-```sh
-python3 reproduce/run_paper.py reference --out runs/reference
-python3 reproduce/run_paper.py capacity --out runs/capacity
-python3 reproduce/run_paper.py network --out runs/network
-```
-
-The exact optional coded dealer mode used by the paper's newer campaigns is `gfni` plus `factor`. It needs AVX2 and GFNI support; it affects coded dealer arithmetic only. On a compatible CPU, the full workload can be repeated in one new directory:
-
-```sh
-python3 reproduce/run_paper.py all --out runs/full --arithmetic gfni --direction factor
-python3 reproduce/regenerate.py --runs runs/full --out reproduced/fresh --figure
-```
-
-On other supported Linux x86-64 CPUs use `--arithmetic portable --direction factor` or omit both flags for the reference/direct mode. The alternative backend changes timing, not the intended wire-format outputs. `all` is the three paper campaigns (reference, capacity, network), not every historical ablation. Fresh aggregation requires a completed `all` run manifest, and regenerates current table bodies from new measurements; older sweep, old-network and arithmetic tables remain explicitly archived. It never replaces the paper's original data. If a stage fails, inspect the manifest and failure files and rerun into a new directory. Do not resume from signing state.
-
-| Stage | Workload | Main script(s) |
-| --- | --- | --- |
-| `smoke` | N=4, H5, both schemes, one trial | `scripts/matched_evaluate.py`, `tests/role_public.py` |
-| `reference` | N=8 H5 and N=40 H10, 5 trials per role mode, reference last leaf | `scripts/role_ablation.py`, `scripts/role_fixed_context.py` |
-| `capacity` | N=8,t=6,f=2, fixed first six trustees, 32 requests; H5 all schemes and H10 Haystack | `scripts/matched_evaluate.py` |
-| `network` | N=40,t=r=30,f=10,H5, 4 link conditions × 3 observations/profile, resident roles | `scripts/paper_network.py` |
-
-The N40 H10 reference campaign materializes all 1024 leaves. It can use substantial disk space and runtime, including the explicit-share baseline's gigabyte-scale private files; allow several GiB of free space, plus room for build outputs and public transcripts. The paper's host was a virtualized AMD EPYC 9V74 with a four-CPU-equivalent quota and 4 GiB RAM. Keep the environment and worker allocation comparable if interpreting timings. Haystack's dealer uses a single worker. Run measurements on an idle host; do not treat different machines or backend modes as directly matched comparisons.
-
-The network harness uses loopback TCP with independent per-link application-level delay/rate shaping and round barriers; it does not require network privileges and is not an actual WAN. The H5 Haystack fixed-quorum run completing only two requests is an expected capacity outcome, not a failed configuration. No baseline is security-equivalent to the proposed profiles.
-
-## 5. Result-to-script mapping
-
-| Paper v0.70 result | Regeneration / raw input | Output |
-| --- | --- | --- |
-| Section 7 full reference measurements (`tab:exp-reference`) | `experimental-evidence/generate_tables.py`; `inherited/validation/role_initialization/reference/` (v0.7) | `tables/reference.tex` |
-| Appendix K observed reference ranges (`tab:exp-ranges`) | Same source | `tables/range.tex` |
-| Appendix K fixed-quorum demand (`tab:exp-capacity`) | `new/fixed8-new-h5/`, `new/fixed8-new-h10/` (v0.8) | `tables/capacity.tex` |
-| Section 7 resident transport (`tab:exp-network`) | `new/network-h5/` (v0.8) | `tables/network.tex` |
-| Appendix K transport ranges (`tab:exp-net-range`) | Same source | `tables/network-range.tex` |
-| Appendix J resource and BCH counts | `analysis/resource_counts.py` | `analysis/resource_counts.txt` |
-| Appendix J comparative work and indexed reads | `analysis/comparative_counts.py` | `analysis/comparative_counts.txt` |
-| Section 7 storage-regime figure and Appendix J sensitivity | `analysis/positioning_counts.py --figures` | `analysis/positioning_counts.txt`, `figures/storage-regimes.pdf` |
-| Extended experiments (not active v0.70 tables) | `experimental-evidence/generate_tables.py` on retained raw metrics | `roles`, `physical`, `small`, `sweep`, `old-network`, `arithmetic` table bodies |
-
-The raw input paths in the table are relative to `experimental-evidence/`. All table paths in `reproduced/` are relative to the chosen regeneration destination. The source generator retains the paper's original directory layout; the wrapper constructs an isolated temporary view to avoid overwriting the published results. See `docs/EXPERIMENTS.md` for direct campaign commands, additional scripts and validation scope.
-
-## 6. Tests and security scope
-
-```sh
+```bash
 cargo test --offline --locked --release --workspace
 python3 tests/differential.py
 python3 experimental-evidence/verify_new.py .
 sh scripts/validate_dealer_arithmetic.sh
 ```
 
-The complete original validation scripts, historical measurement logs and public fixtures are included. Historical README files are provenance documents for the evolution of **this** workspace, not separately executable versions; use this README for installation and current commands. See `specification/` for the construction/encoding details and `validation/` for extended data. Tests check implementation behavior, not a proof of cryptographic security. The prototype assumes trusted setup, independent local approval, monotone durable state and authenticated repository pins; all roles in the harness run under one OS identity. No physical rollback/cloning resistance, power-loss certification, production transport, side-channel or complete erasure claim is made. Do not use the test provisioning for production.
+For arithmetic-specific validation, use hardware compatible with the selected backend. Further tests and extended experiments are described in [docs/EXPERIMENTS.md](docs/EXPERIMENTS.md), `specification/` and `validation/`.
 
-## 7. Repository layout
+The implementation is a research prototype. It assumes trusted setup, independent local approval, monotone durable trustee state and authenticated repository pins. Harness roles execute under a single OS identity. Physical rollback or cloning resistance, power-loss certification, production transport, side-channel resistance and complete erasure are not established. Tests validate implementation behavior; they do not replace the security proofs in the paper. Do not use the test provisioning in production.
 
+## 8. Repository layout
+
+```text
+crates/                 Rust implementations and common components
+reproduce/              Main experiment launcher and result regeneration
+scripts/                Protocol, benchmark and validation drivers
+experimental-evidence/  Archived measurements and experimental table generator
+analysis/               Analytical resource and comparison calculations
+reference/              Independent Python reference implementation
+specification/          Algorithms, encodings and role interfaces
+tests/                  Differential and public-transcript checks
+validation/             Extended validation evidence
+experiments/            Implementation microbenchmarks
+test-vectors/           Public test fixtures
+tables/                 Archived LaTeX table bodies
+figures/                Archived analytical figures
+docs/                   Experiment instructions and provenance
 ```
-crates/                  single current Rust workspace (v0.8)
-reference/, tests/       Python reference checks and test drivers
-specification/           detailed algorithm, encoding and role documentation
-scripts/                 original campaign and validation scripts + paper_network.py
-reproduce/               new single-version runner and non-destructive regeneration wrapper
-analysis/                original paper calculation scripts and exact expected output
-experimental-evidence/   paper's raw archived data and table generator
-validation/              complete inherited public validation/extended results
-experiments/             isolated implementation microbenchmarks
-test-vectors/            public research fixtures
-tables/, figures/        reference generated outputs
-docs/                    provenance, result mapping and verification report
-```
 
-No earlier implementation workspace, private provisioning, compiler distribution or build directory is included. Original source archive fingerprint and paper measurement provenance are in `docs/`. No software license was supplied by the source archives; confirm the authors' license and distribution rights before publishing the repository publicly. For anonymous review, follow the venue's artifact-access policy.
+## 9. Citation and license
+
+If you use this artifact, please cite the accompanying paper:
+
+Anis Bkakria. *One Round or Two? — Stateful Threshold Hash-Based Signatures from Symmetric Primitives.* IRT SystemX, France.
+
+Repository: <https://github.com/nserser/SC-HBS>.
+
+This repository is a research artifact. No software license was supplied with the original source archives; contact the author regarding licensing and redistribution permissions.
