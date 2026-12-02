@@ -1,0 +1,11 @@
+PASS: independent Rabin irreducibility certificates for both field polynomials
+PASS: 262144 exhaustive GF(512) products
+Runtime x86 PCLMULQDQ: true
+PASS: BCH 234-degree binary generator, 56 roots, 256 independent systematic rows, no zero columns
+PASS: Rust/Python differential vectors {'mul256': 64, 'bch': 64, 'digits': 256, 'domain': 64, 'generator': 1, 'acceleration': 1}
+PASS: RFC 8554 Appendix F Test Case 2 full top-level LMS public key, h=10,w=4
+PASS: w=1, complete Rust/Python identical key and signature (8684 bytes); both verify, tampering rejected
+PASS: w=2, complete Rust/Python identical key and signature (4460 bytes); both verify, tampering rejected
+PASS: w=4, complete Rust/Python identical key and signature (2348 bytes); both verify, tampering rejected
+PASS: w=8, complete Rust/Python identical key and signature (1292 bytes); both verify, tampering rejected
+ALL DIFFERENTIAL CHECKS PASSED

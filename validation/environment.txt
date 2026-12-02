@@ -1,0 +1,25 @@
+rustc 1.100.1 (20ddd0171 2026-11-25)
+binary: rustc
+commit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+commit-date: 2026-11-25
+host: x86_64-unknown-linux-gnu
+release: 1.100.1
+LLVM version: 23.1.5
+cargo 1.100.1 (3acc79c0c 2026-11-05)
+rustfmt 1.11.0-stable (20ddd01716 2026-11-25)
+OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)
+Python 3.13.5
+Linux x86_64
+model name	: INTEL(R) XEON(R) PLATINUM 8573C
+cgroup cpu.max: 400000 100000
+cgroup memory.max: 4294967296
+6f4516ddff97b3931ac8789470644886ec63cf4b8fc799b8731377fdca7c0114  /mnt/data/SC_HBS_Paper_v0.35_Source.zip
+cf0d1dc00dbccc0bc63ec0bdb3da8bafe3e969cb3fbfa36dc5e6205467a50fea  /mnt/data/rust-1.100.1-x86_64-unknown-linux-gnu.tar.xz
+Official toolchain checksum unavailable for comparison; authentication outstanding.
+	linux-vdso.so.1 (0x00007fbe88990000)
+	libcrypto.so.3 => /lib/x86_64-linux-gnu/libcrypto.so.3 (0x00007fbe882d8000)
+	libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007fbe882ab000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007fbe880b7000)
+	libz.so.1 => /lib/x86_64-linux-gnu/libz.so.1 (0x00007fbe88097000)
+	libzstd.so.1 => /lib/x86_64-linux-gnu/libzstd.so.1 (0x00007fbe87fcb000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007fbe88992000)

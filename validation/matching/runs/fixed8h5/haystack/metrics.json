@@ -1,0 +1,108 @@
+{
+  "scheme": "haystack",
+  "n": 8,
+  "t": 6,
+  "f": 2,
+  "height": 5,
+  "setup": {
+    "setup_ms": 190.395381,
+    "setup_workers": 1,
+    "dealer_rss_kib": 5576,
+    "public_bytes": 1111173,
+    "public_allocated_bytes": 1187840,
+    "private_bytes_initial": 131616,
+    "private_allocated_initial": 196608,
+    "private_bytes_final": 131616,
+    "private_allocated_final": 196608
+  },
+  "requested_trials": 32,
+  "fixed_quorum": true,
+  "trials": [
+    {
+      "q": 0,
+      "ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "rtt_ms": null,
+      "mbps_per_link": null,
+      "workers": 4,
+      "request_bytes": 702,
+      "response_bytes": 15360,
+      "relay_frame_bytes": 0,
+      "relay_ms": 0.0,
+      "phase1_ms": 16.901125,
+      "prepare_ms": 3.703918,
+      "phase2_ms": 19.239138,
+      "combine_ms": 6.516862,
+      "phase1_per_process_ms": [
+        9.991725,
+        9.157006,
+        8.707368,
+        8.326593,
+        6.499967,
+        6.447688
+      ],
+      "phase2_per_process_ms": [
+        6.696554,
+        7.604523,
+        6.384533,
+        7.815973,
+        11.587714,
+        11.065927
+      ],
+      "online_wall_ms": 47.59053,
+      "role_wall_ms": 46.361043,
+      "verify_ms": 6.696944,
+      "signature_bytes": 2348,
+      "logical_index": 0
+    },
+    {
+      "q": 28,
+      "ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "rtt_ms": null,
+      "mbps_per_link": null,
+      "workers": 4,
+      "request_bytes": 702,
+      "response_bytes": 15360,
+      "relay_frame_bytes": 0,
+      "relay_ms": 0.0,
+      "phase1_ms": 18.372842,
+      "prepare_ms": 4.363498,
+      "phase2_ms": 15.000724,
+      "combine_ms": 4.015038,
+      "phase1_per_process_ms": [
+        9.692089,
+        8.765526,
+        10.221722,
+        8.697413,
+        6.278378,
+        7.704935
+      ],
+      "phase2_per_process_ms": [
+        8.98762,
+        7.944466,
+        11.14778,
+        7.515044,
+        6.542912,
+        5.669454
+      ],
+      "online_wall_ms": 42.886163,
+      "role_wall_ms": 41.752102,
+      "verify_ms": 3.296113,
+      "signature_bytes": 2348,
+      "logical_index": 1
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+START coded 8 5
+SETUP coded 928.586003
+TRIAL coded light 0 31.98
+TRIAL coded compact 1 34.73
+TRIAL coded resident 2 20.6
+TRIAL coded resident-compact 3 19.14
+TRIAL coded fresh 4 39.29
+TRIAL coded resident-compact 5 17.86
+TRIAL coded resident 6 17.94
+TRIAL coded fresh 7 38.15
+TRIAL coded light 8 31.75
+TRIAL coded compact 9 31.1
+TRIAL coded resident 10 21.93
+TRIAL coded compact 11 29.74
+TRIAL coded resident-compact 12 17.77
+TRIAL coded light 13 29.64
+TRIAL coded fresh 14 29.47
+TRIAL coded light 15 28.04
+TRIAL coded resident 16 16.67
+TRIAL coded resident-compact 17 17.79
+TRIAL coded compact 18 31.67
+TRIAL coded fresh 19 29.12
+TRIAL coded compact 20 32.88
+TRIAL coded light 21 34.02
+TRIAL coded fresh 22 31.34
+TRIAL coded resident 23 17.72
+TRIAL coded resident-compact 24 18.99
+Independent Python: authenticated 6 coded openings, reconstructed 67 cut values (direct=fused), byte-exact 2348-byte native signature
+START r2 8 5
+SETUP r2 103.07805
+TRIAL r2 light 0 39.43
+TRIAL r2 resident-reverify 1 16.72
+TRIAL r2 resident 2 14.74
+TRIAL r2 compact 3 34.88
+TRIAL r2 fresh 4 36.72
+TRIAL r2 resident-compact 5 15.69
+TRIAL r2 resident-compact 6 17.08
+TRIAL r2 resident 7 18.18
+TRIAL r2 fresh 8 37.6
+TRIAL r2 light 9 40.27
+TRIAL r2 compact 10 38.93
+TRIAL r2 resident-reverify 11 16.18
+TRIAL r2 resident 12 17.54
+TRIAL r2 resident-reverify 13 18.64
+TRIAL r2 resident-compact 14 17.89
+TRIAL r2 light 15 40.59
+TRIAL r2 compact 16 39.34
+TRIAL r2 fresh 17 38.27
+TRIAL r2 light 18 37.39
+TRIAL r2 resident 19 17.68
+TRIAL r2 compact 20 37.07
+TRIAL r2 resident-reverify 21 17.08
+TRIAL r2 fresh 22 39.95
+TRIAL r2 resident-compact 23 15.36
+TRIAL r2 resident-reverify 24 15.58
+TRIAL r2 fresh 25 39.69
+TRIAL r2 light 26 39.08
+TRIAL r2 resident-compact 27 18.79
+TRIAL r2 resident 28 16.85
+TRIAL r2 compact 29 41.87
+Independent Python: authenticated 6 receipts, 6 multiproofs, reconstructed R and 67 cut values, byte-exact 2348-byte native signature
+START aspen 8 5
+SETUP aspen 154.367463
+TRIAL aspen compact 0 18.17
+TRIAL aspen resident 1 7.53
+TRIAL aspen resident-compact 2 6.66
+TRIAL aspen fresh 3 20.21
+TRIAL aspen fresh 4 17.14
+TRIAL aspen compact 5 17.77
+TRIAL aspen resident-compact 6 7.39
+TRIAL aspen resident 7 7.61
+TRIAL aspen compact 8 17.28
+TRIAL aspen fresh 9 16.25
+TRIAL aspen resident-compact 10 6.94
+TRIAL aspen resident 11 7.39
+TRIAL aspen resident 12 7.36
+TRIAL aspen resident-compact 13 7.12
+TRIAL aspen fresh 14 17.53
+TRIAL aspen compact 15 17.87
+TRIAL aspen compact 16 21.98
+TRIAL aspen resident-compact 17 9.42
+TRIAL aspen resident 18 7.65
+TRIAL aspen fresh 19 18.31
+PASS independent public transcript aspen 19 2348
+START haystack 8 5
+SETUP haystack 143.616026
+TRIAL haystack compact 0 35.99
+TRIAL haystack resident 1 24.04
+TRIAL haystack resident-compact 2 22.21
+TRIAL haystack fresh 3 42.34
+TRIAL haystack fresh 4 39.65
+TRIAL haystack compact 5 51.25
+TRIAL haystack resident-compact 6 40.87
+TRIAL haystack resident 7 19.7
+TRIAL haystack compact 8 46.29
+TRIAL haystack fresh 9 35.71
+TRIAL haystack resident-compact 10 15.72
+TRIAL haystack resident 11 16.55
+TRIAL haystack resident 12 13.13
+TRIAL haystack resident-compact 13 22.63
+TRIAL haystack fresh 14 39.21
+TRIAL haystack compact 15 45.43
+TRIAL haystack compact 16 53.51
+TRIAL haystack resident-compact 17 15.2
+TRIAL haystack resident 18 14.44
+TRIAL haystack fresh 19 99.0
+PASS independent public transcript haystack 19 2348
+START prawns 8 5
+SETUP prawns 517.23367
+TRIAL prawns compact 0 18.17
+TRIAL prawns resident 1 8.1
+TRIAL prawns resident-compact 2 9.41
+TRIAL prawns fresh 3 20.66
+TRIAL prawns fresh 4 21.12
+TRIAL prawns compact 5 18.0
+TRIAL prawns resident-compact 6 7.59
+TRIAL prawns resident 7 8.59
+TRIAL prawns compact 8 19.2
+TRIAL prawns fresh 9 17.1
+TRIAL prawns resident-compact 10 6.88
+TRIAL prawns resident 11 8.24
+TRIAL prawns resident 12 6.53
+TRIAL prawns resident-compact 13 6.51
+TRIAL prawns fresh 14 16.8
+TRIAL prawns compact 15 20.49
+TRIAL prawns compact 16 20.55
+TRIAL prawns resident-compact 17 10.66
+TRIAL prawns resident 18 8.45
+TRIAL prawns fresh 19 19.47
+PASS independent public transcript prawns 19 2348
+START prawns-indexed 8 5
+SETUP prawns-indexed 551.365769
+TRIAL prawns-indexed compact 0 21.78
+TRIAL prawns-indexed resident 1 8.7
+TRIAL prawns-indexed resident-compact 2 8.87
+TRIAL prawns-indexed fresh 3 19.35
+TRIAL prawns-indexed fresh 4 21.42
+TRIAL prawns-indexed compact 5 25.14
+TRIAL prawns-indexed resident-compact 6 9.09
+TRIAL prawns-indexed resident 7 12.05
+TRIAL prawns-indexed compact 8 23.18
+TRIAL prawns-indexed fresh 9 26.99
+TRIAL prawns-indexed resident-compact 10 8.6
+TRIAL prawns-indexed resident 11 7.85
+TRIAL prawns-indexed resident 12 7.53
+TRIAL prawns-indexed resident-compact 13 7.31
+TRIAL prawns-indexed fresh 14 17.88
+TRIAL prawns-indexed compact 15 19.53
+TRIAL prawns-indexed compact 16 20.65
+TRIAL prawns-indexed resident-compact 17 15.16
+TRIAL prawns-indexed resident 18 8.62
+TRIAL prawns-indexed fresh 19 18.09
+PASS independent public transcript prawns-indexed 19 2348
+START aspen-stream 40 10
+SETUP aspen-stream 12105.322627
+TRIAL aspen-stream compact 0 76.07
+TRIAL aspen-stream resident 1 27.58
+TRIAL aspen-stream resident-compact 2 37.68
+TRIAL aspen-stream fresh 3 84.42
+TRIAL aspen-stream fresh 4 82.22
+TRIAL aspen-stream compact 5 71.69
+TRIAL aspen-stream resident-compact 6 50.83
+TRIAL aspen-stream resident 7 88.97
+TRIAL aspen-stream compact 8 75.81
+TRIAL aspen-stream fresh 9 78.1
+TRIAL aspen-stream resident-compact 10 29.02
+TRIAL aspen-stream resident 11 25.73
+TRIAL aspen-stream resident 12 33.35
+TRIAL aspen-stream resident-compact 13 26.3
+TRIAL aspen-stream fresh 14 73.15
+TRIAL aspen-stream compact 15 70.28
+TRIAL aspen-stream compact 16 61.62
+TRIAL aspen-stream resident-compact 17 26.13
+TRIAL aspen-stream resident 18 24.56
+TRIAL aspen-stream fresh 1023 64.63
+PASS independent public transcript aspen-stream 1023 2508
+START haystack-designated 40 10
+SETUP haystack-designated 11809.261664
+TRIAL haystack-designated compact 0 158.28
+TRIAL haystack-designated resident 1 60.68
+TRIAL haystack-designated resident-compact 2 56.37
+TRIAL haystack-designated fresh 3 146.63
+TRIAL haystack-designated fresh 4 151.29
+TRIAL haystack-designated compact 5 226.03
+TRIAL haystack-designated resident-compact 6 61.45
+TRIAL haystack-designated resident 7 49.16
+TRIAL haystack-designated compact 8 131.86
+TRIAL haystack-designated fresh 9 134.01
+TRIAL haystack-designated resident-compact 10 64.86
+TRIAL haystack-designated resident 11 57.28
+TRIAL haystack-designated resident 12 71.24
+TRIAL haystack-designated resident-compact 13 79.28
+TRIAL haystack-designated fresh 14 150.44
+TRIAL haystack-designated compact 15 147.16
+TRIAL haystack-designated compact 16 163.38
+TRIAL haystack-designated resident-compact 17 53.6
+TRIAL haystack-designated resident 18 51.5
+TRIAL haystack-designated fresh 1023 121.88
+PASS independent public transcript haystack-designated 1023 2508
+START r2 40 10
+SETUP r2 10762.016
+TRIAL r2 light 0 163.45
+TRIAL r2 resident-reverify 1 87.48
+TRIAL r2 resident 2 83.15
+TRIAL r2 compact 3 161.56
+TRIAL r2 fresh 4 167.95
+TRIAL r2 resident-compact 5 75.27
+TRIAL r2 resident-compact 6 77.37
+TRIAL r2 resident 7 82.24
+TRIAL r2 fresh 8 161.51
+TRIAL r2 light 9 169.98
+TRIAL r2 compact 10 161.23
+TRIAL r2 resident-reverify 11 74.38
+TRIAL r2 resident 12 72.55
+TRIAL r2 resident-reverify 13 76.48
+TRIAL r2 resident-compact 14 83.12
+TRIAL r2 light 15 154.17
+TRIAL r2 compact 16 149.29
+TRIAL r2 fresh 17 157.18
+TRIAL r2 light 18 146.79
+TRIAL r2 resident 19 79.28
+TRIAL r2 compact 20 153.62
+TRIAL r2 resident-reverify 21 82.97
+TRIAL r2 fresh 22 168.12
+TRIAL r2 resident-compact 23 75.35
+TRIAL r2 resident-reverify 24 84.12
+TRIAL r2 fresh 25 152.68
+TRIAL r2 light 26 158.18
+TRIAL r2 resident-compact 27 79.59
+TRIAL r2 resident 28 80.21
+TRIAL r2 compact 1023 151.84
+Independent Python: authenticated 30 receipts, 30 multiproofs, reconstructed R and 67 cut values, byte-exact 2508-byte native signature
+START coded 40 10
+SETUP coded 118497.707995
+TRIAL coded light 0 115.93
+TRIAL coded compact 1 119.25
+TRIAL coded resident 2 78.64
+TRIAL coded resident-compact 3 74.7
+TRIAL coded fresh 4 124.17
+TRIAL coded resident-compact 5 63.75
+TRIAL coded resident 6 68.57
+TRIAL coded fresh 7 112.13
+TRIAL coded light 8 108.99
+TRIAL coded compact 9 97.98
+TRIAL coded resident 10 70.16
+TRIAL coded compact 11 106.64
+TRIAL coded resident-compact 12 60.44
+TRIAL coded light 13 101.79
+TRIAL coded fresh 14 113.66
+TRIAL coded light 15 118.02
+TRIAL coded resident 16 63.81
+TRIAL coded resident-compact 17 70.93
+TRIAL coded compact 18 105.78
+TRIAL coded fresh 19 110.83
+TRIAL coded compact 20 108.49
+TRIAL coded light 21 104.35
+TRIAL coded fresh 22 105.39
+TRIAL coded resident 23 63.33
+TRIAL coded resident-compact 1023 73.95
+Independent Python: authenticated 30 coded openings, reconstructed 67 cut values (direct=fused), byte-exact 2508-byte native signature

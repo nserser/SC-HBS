@@ -1,0 +1,18 @@
+START aspen 4 5
+SETUP aspen 67.9236
+PASS aspen 17
+START haystack 4 5
+SETUP haystack 110.425421
+PASS haystack 17
+START coded 4 5
+SETUP coded 1462.043904
+PASS coded 17
+START prawns 4 5
+SETUP prawns 179.25204
+PASS prawns 17
+START prawns-indexed 4 5
+SETUP prawns-indexed 163.223301
+PASS prawns-indexed 17
+START r2 4 5
+SETUP r2 138.74143
+PASS r2 17

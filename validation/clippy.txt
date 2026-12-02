@@ -1,0 +1,3 @@
+    Checking schbs-core v0.1.0 (/mnt/data/schbs-foundation-v0.1/crates/schbs-core)
+    Checking schbs-cli v0.1.0 (/mnt/data/schbs-foundation-v0.1/crates/schbs-cli)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.33s

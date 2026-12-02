@@ -1,0 +1,5 @@
+Mathematical reference: SC_HBS_Paper_v0.35_Source.zip
+SHA256 6f4516ddff97b3931ac8789470644886ec63cf4b8fc799b8731377fdca7c0114
+Implementation ancestor: SC_HBS_Implementation_Baselines_v0.4_Source.zip
+SHA256 d95e13b0d4e5aec39dd4c508d0e4ef17c5c41eade6ccbb615cbcfc09d0e53144
+386 inherited files, 384 identical, two modified: README.md and crates/schbs-baselines/src/lib.rs (module declarations appended). No deletions. Original README preserved separately. Existing cryptographic scheme code unchanged. Benchmark binaries built from the new adapter before whitespace-only formatting of its three new Rust files; package metadata unchanged.

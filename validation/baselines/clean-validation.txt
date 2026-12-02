@@ -1,0 +1,182 @@
+   Compiling schbs-core v0.1.0 (/tmp/clean04/schbs-v0.4/crates/schbs-core)
+   Compiling schbs-r2 v0.2.0 (/tmp/clean04/schbs-v0.4/crates/schbs-r2)
+   Compiling schbs-coded v0.3.0 (/tmp/clean04/schbs-v0.4/crates/schbs-coded)
+   Compiling schbs-cli v0.1.0 (/tmp/clean04/schbs-v0.4/crates/schbs-cli)
+   Compiling schbs-baselines v0.4.0 (/tmp/clean04/schbs-v0.4/crates/schbs-baselines)
+    Finished `release` profile [optimized] target(s) in 7.05s
+   Compiling schbs-coded v0.3.0 (/tmp/clean04/schbs-v0.4/crates/schbs-coded)
+   Compiling schbs-baselines v0.4.0 (/tmp/clean04/schbs-v0.4/crates/schbs-baselines)
+   Compiling schbs-r2 v0.2.0 (/tmp/clean04/schbs-v0.4/crates/schbs-r2)
+   Compiling schbs-core v0.1.0 (/tmp/clean04/schbs-v0.4/crates/schbs-core)
+   Compiling schbs-cli v0.1.0 (/tmp/clean04/schbs-v0.4/crates/schbs-cli)
+    Finished `release` profile [optimized] target(s) in 22.15s
+     Running unittests src/lib.rs (target/release/build/schbs-baselines/49364c274c7feb2d/out/schbs_baselines-49364c274c7feb2d)
+
+running 6 tests
+test tests::limits ... ok
+test tests::hmac_known_answer ... ok
+test tests::aspen_correctness ... ok
+test tests::haystack_shards_and_state ... ok
+test tests::prawns_pair_masks_and_state ... ok
+test tests::prawns_indexed_and_master_identity ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.35s
+
+     Running unittests src/main.rs (target/release/build/schbs-baselines/fba66f51c6ad0329/out/schbs_baselines-fba66f51c6ad0329)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/release/build/schbs-cli/ec16f3993629fa4d/out/schbs_cli-ec16f3993629fa4d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/release/build/schbs-coded/ccafe6d90d0d319f/out/schbs_coded-ccafe6d90d0d319f)
+
+running 5 tests
+test state::crash_tests::crash_child ... ok
+test linear::tests::matrix_matches_scalar ... ok
+test tests::raw_address_equivalence ... ok
+
+running 1 test
+
+running 1 test
+test state::crash_tests::process_death_before_and_after_commit ... ok
+test repository::reference_profile_test::full_reference_parameters_last_leaf ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.26s
+
+     Running unittests src/main.rs (target/release/build/schbs-coded/9167fcacb435d234/out/schbs_coded-9167fcacb435d234)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/end_to_end.rs (target/release/build/schbs-coded/47843bc7f4eb28a2/out/end_to_end-47843bc7f4eb28a2)
+
+running 3 tests
+test malformed_opening_smoke ... ok
+test full_protocol_adversarial ... ok
+test all_native_widths_and_cross_setup ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.22s
+
+     Running unittests src/lib.rs (target/release/build/schbs-core/6bd883e68732d6c6/out/schbs_core-6bd883e68732d6c6)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/foundation.rs (target/release/build/schbs-core/e90cd37ec317c65f/out/foundation-e90cd37ec317c65f)
+
+running 17 tests
+test digits_and_checksum ... ok
+test domain_shape ... ok
+test domain_all_families ... ok
+test field_boundaries ... ok
+test embeddings ... ok
+test dealer_rng_native_cells ... ok
+test free_xor_identity_all_code_positions ... ok
+test interpolation_and_systematic ... ok
+test inverse9_all ... ok
+test native_lengths_and_rejection ... ok
+test os_random_smoke ... ok
+test bch_structure ... ok
+test sha_known ... ok
+test thresholds_and_state ... ok
+test scalar_sharing_30_of_40 ... ok
+test gf256_differential ... ok
+test fused_equals_direct ... ok
+
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/lib.rs (target/release/build/schbs-r2/192e3fca91f76f4e/out/schbs_r2-192e3fca91f76f4e)
+
+running 2 tests
+test state::crash_tests::crash_child ... ok
+
+running 1 test
+
+running 1 test
+test state::crash_tests::process_death_before_and_after_commit ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/main.rs (target/release/build/schbs-r2/6c8201f2f2f7e74a/out/schbs_r2-6c8201f2f2f7e74a)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/end_to_end.rs (target/release/build/schbs-r2/cfa717ce5e38aadd/out/end_to_end-cfa717ce5e38aadd)
+
+running 6 tests
+test bounded_parser_mutation_smoke ... ok
+test concurrent_conflicting_authorization ... ok
+test mixed_receipts_with_r_greater_than_t ... ok
+test full_protocol_adversarial ... ok
+test width_and_distinct_threshold_profiles ... ok
+test reference_committee_h5 ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.11s
+
+   Doc-tests schbs_baselines
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests schbs_coded
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests schbs_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests schbs_r2
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+PASS: independent Rabin irreducibility certificates for both field polynomials
+PASS: 262144 exhaustive GF(512) products
+Runtime x86 PCLMULQDQ: true
+PASS: BCH 234-degree binary generator, 56 roots, 256 independent systematic rows, no zero columns
+PASS: Rust/Python differential vectors {'mul256': 64, 'bch': 64, 'digits': 256, 'domain': 64, 'generator': 1, 'acceleration': 1}
+PASS: RFC 8554 Appendix F Test Case 2 full top-level LMS public key, h=10,w=4
+PASS: w=1, complete Rust/Python identical key and signature (8684 bytes); both verify, tampering rejected
+PASS: w=2, complete Rust/Python identical key and signature (4460 bytes); both verify, tampering rejected
+PASS: w=4, complete Rust/Python identical key and signature (2348 bytes); both verify, tampering rejected
+PASS: w=8, complete Rust/Python identical key and signature (1292 bytes); both verify, tampering rejected
+ALL DIFFERENTIAL CHECKS PASSED
+Independent Python: authenticated 30 coded openings, reconstructed 67 cut values (direct=fused), byte-exact 2348-byte native signature
+Valid native LMS signature
+PASS: coded-h5-N40 independent Python and all three Rust combination paths byte identical
+Independent Python: authenticated 3 coded openings, reconstructed 67 cut values (direct=fused), byte-exact 2508-byte native signature
+Valid native LMS signature
+PASS: coded-h10-N4 independent Python and all three Rust combination paths byte identical
+Independent Python: authenticated 30 receipts, 30 multiproofs, reconstructed R and 67 cut values, byte-exact 2508-byte native signature
+PASS: inherited R2 public reference fixture
+PASS: 38 independent LMS verifications and altered-message rejections
+N,t,f,L,coalitions,haystack_min_per_coalition,haystack_min_D_for_L_each,smallest_RFC_height,prawns_per_leaf_keys_bytes,prawns_indexed_keys_bytes,prawns_independent_keys_bytes,aspen_private_bytes
+4,3,1,32,4,8,128,10,1280,1280,40960,4116480
+4,3,1,1024,4,256,4096,15,1280,1280,1310720,131727360
+8,6,2,32,28,1,896,10,9216,9216,294912,8232960
+8,6,2,1024,28,36,28672,15,9216,9216,9437184,263454720
+12,9,3,32,220,0,7040,15,72192,72192,2310144,12349440
+12,9,3,1024,220,4,225280,20,72192,72192,73924608,395182080
+16,12,4,32,1820,0,58240,20,714752,714752,22872064,16465920
+16,12,4,1024,1820,0,1863680,25,714752,714752,731906048,526909440
+24,18,6,32,134596,0,4307072,25,77563392,77563392,2482028544,24698880
+24,18,6,1024,134596,0,137826304,outside-RFC-profile,77563392,77563392,79424913408,790364160
+40,30,10,32,847660528,0,27125136896,outside-RFC-profile,813754208000,813754208000,26040134656000,41164800
+40,30,10,1024,847660528,0,868004380672,outside-RFC-profile,813754208000,813754208000,833284308992000,1317273600

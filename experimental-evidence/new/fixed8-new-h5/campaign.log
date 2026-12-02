@@ -1,0 +1,25 @@
+START prawns 8 5
+SETUP prawns 588.294315
+PASS independent public transcript prawns 31 2348
+PASS prawns 32
+START r2 8 5
+SETUP r2 113.717478
+Independent Python: authenticated 6 receipts, 6 multiproofs, reconstructed R and 67 cut values, byte-exact 2348-byte native signature
+PASS r2 32
+START aspen 8 5
+SETUP aspen 124.508754
+PASS independent public transcript aspen 31 2348
+PASS aspen 32
+START prawns-indexed 8 5
+SETUP prawns-indexed 536.663187
+PASS independent public transcript prawns-indexed 31 2348
+PASS prawns-indexed 32
+START haystack 8 5
+SETUP haystack 136.849317
+CAPACITY_EXHAUSTED haystack completed 2 requested 32
+PASS independent public transcript haystack 28 2348
+PASS haystack 2
+START coded 8 5
+SETUP coded 865.633681
+Independent Python: authenticated 6 coded openings, reconstructed 67 cut values (direct=fused), byte-exact 2348-byte native signature
+PASS coded 32

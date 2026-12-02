@@ -1,0 +1,4 @@
+rep,order,mode,height,workers,wall_seconds,time_elapsed_seconds,user_seconds,sys_seconds,peak_rss_kib,public_bytes,private_bytes,leaves,status
+0,0,gfni,10,4,114.98253429900001,114.98,448.36,2.09,21376,788952376,332000,1024,verified
+0,1,gfni-factor,10,4,114.64036742300004,114.63,447.76,2.86,17252,788952376,332000,1024,verified
+0,2,reference,10,4,121.42364963799992,121.42,466.79,1.8,20788,788952376,332000,1024,verified

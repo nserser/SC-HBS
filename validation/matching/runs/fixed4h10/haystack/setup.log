@@ -1,0 +1,25 @@
+Trusted manifest pin: 2bb5fb979b6f2449983f8589f37739e5b0d9afb15223d9c2a6c76efadf870eb6
+kernel_ms=2505.528 total_ms=3290.770
+	Command being timed: "/mnt/data/matchwork/schbs-v0.4/target/release/baseline-disk dealer haystack /tmp/matchedruns/fixed4h10/haystack/setup 4 3 1 10"
+	User time (seconds): 2.40
+	System time (seconds): 0.36
+	Percent of CPU this job got: 83%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.29
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 46540
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 11620
+	Voluntary context switches: 4252
+	Involuntary context switches: 52
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 74640
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

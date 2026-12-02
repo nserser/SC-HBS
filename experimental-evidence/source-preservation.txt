@@ -1,0 +1,5 @@
+Original files: 29
+Unchanged: 24
+Missing: 0
+Modified: README.md, main.tex, sections/01-introduction.tex, sections/07-evaluation.tex, sections/08-conclusion.tex
+All original proof appendices A--H, constructions, reference bibliography and analytical scripts/tables preserved.

@@ -1,0 +1,6 @@
+[workspace]
+members = ["crates/schbs-core", "crates/schbs-cli", "crates/schbs-r2", "crates/schbs-coded", "crates/schbs-baselines"]
+resolver = "3"
+[profile.release]
+lto = "thin"
+codegen-units = 1

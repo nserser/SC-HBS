@@ -1,0 +1,107 @@
+START aspen 8 5
+SETUP aspen 133.14126
+PASS aspen 19
+START haystack 8 5
+SETUP haystack 199.511355
+PASS haystack 19
+START coded 8 5
+SETUP coded 3448.042892
+PASS coded 19
+START prawns 8 5
+SETUP prawns 1189.714334
+PASS prawns 19
+START prawns-indexed 8 5
+SETUP prawns-indexed 1191.804987
+PASS prawns-indexed 19
+START r2 8 5
+SETUP r2 259.65326
+PASS r2 19
+START aspen 12 5
+SETUP aspen 186.93177
+PASS aspen 7
+START haystack-designated 12 5
+SETUP haystack-designated 276.11625
+PASS haystack-designated 7
+START coded 12 5
+SETUP coded 4665.429755
+PASS coded 7
+START prawns 12 5
+SETUP prawns 10009.702973
+PASS prawns 7
+START prawns-indexed 12 5
+SETUP prawns-indexed 9997.707367
+PASS prawns-indexed 7
+START r2 12 5
+SETUP r2 339.730927
+PASS r2 7
+START aspen 16 5
+SETUP aspen 501.87588
+PASS aspen 7
+START haystack-designated 16 5
+SETUP haystack-designated 387.982891
+PASS haystack-designated 7
+START coded 16 5
+SETUP coded 5813.45367
+PASS coded 7
+START prawns 16 5
+SETUP prawns 86441.426655
+PASS prawns 7
+START prawns-indexed 16 5
+SETUP prawns-indexed 86164.804164
+PASS prawns-indexed 7
+START r2 16 5
+SETUP r2 512.825467
+PASS r2 7
+START aspen 24 5
+SETUP aspen 532.878222
+PASS aspen 7
+START haystack-designated 24 5
+SETUP haystack-designated 548.366829
+PASS haystack-designated 7
+START coded 24 5
+SETUP coded 10467.20063
+PASS coded 7
+START r2 24 5
+SETUP r2 851.958366
+PASS r2 7
+START aspen 40 5
+SETUP aspen 1222.688089
+PASS aspen 7
+START haystack-designated 40 5
+SETUP haystack-designated 877.034254
+PASS haystack-designated 7
+START coded 40 5
+SETUP coded 15871.907456
+PASS coded 7
+START r2 40 5
+SETUP r2 1113.871768
+PASS r2 7
+START aspen 4 5
+SETUP aspen 75.535385
+PASS aspen 32
+START haystack 4 5
+SETUP haystack 109.717247
+CAPACITY_EXHAUSTED haystack completed 8 requested 32
+PASS haystack 8
+START coded 4 5
+SETUP coded 1965.63438
+PASS coded 32
+START prawns 4 5
+SETUP prawns 161.651563
+PASS prawns 32
+START r2 4 5
+SETUP r2 149.669184
+PASS r2 32
+START haystack 4 10
+SETUP haystack 3296.7724
+PASS haystack 32
+START haystack 8 5
+SETUP haystack 190.395381
+CAPACITY_EXHAUSTED haystack completed 2 requested 32
+PASS haystack 2
+START haystack 8 10
+SETUP haystack 5276.65749
+PASS haystack 32
+START r2 40 10
+SETUP r2 28102.509194
+PASS r2 7

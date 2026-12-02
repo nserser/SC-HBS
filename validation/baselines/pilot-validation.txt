@@ -1,0 +1,15 @@
+PASS native-4
+PASS haystack-4
+PASS aspen-4
+PASS prawns-4
+PASS prawns-indexed-4
+PASS coded-4
+PASS r2-4
+PASS native-8
+PASS haystack-8
+PASS aspen-8
+PASS prawns-8
+PASS prawns-indexed-8
+PASS coded-8
+PASS r2-8
+PASS: 38 independent LMS verifications and altered-message rejections

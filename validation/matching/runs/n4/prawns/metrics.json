@@ -1,0 +1,496 @@
+{
+  "scheme": "prawns",
+  "n": 4,
+  "t": 3,
+  "f": 1,
+  "height": 5,
+  "setup": {
+    "setup_ms": 179.25204,
+    "setup_workers": 1,
+    "dealer_rss_kib": 5988,
+    "public_bytes": 1035397,
+    "public_allocated_bytes": 1056768,
+    "private_bytes_initial": 109712,
+    "private_allocated_initial": 131072,
+    "private_bytes_final": 109712,
+    "private_allocated_final": 131072
+  },
+  "trials": [
+    {
+      "q": 0,
+      "ids": [
+        0,
+        1,
+        2
+      ],
+      "rtt_ms": 200,
+      "mbps_per_link": 20,
+      "workers": 4,
+      "request_bytes": 171,
+      "response_bytes": 6480,
+      "relay_frame_bytes": 24,
+      "relay_ms": 206.423935,
+      "phase1_ms": 9.687448,
+      "prepare_ms": 0.0,
+      "phase2_ms": 0.0,
+      "combine_ms": 4.871731,
+      "phase1_per_process_ms": [
+        7.900942,
+        7.0975,
+        7.055717
+      ],
+      "online_wall_ms": 221.194782,
+      "role_wall_ms": 14.559179,
+      "verify_ms": 3.368563,
+      "signature_bytes": 2348
+    },
+    {
+      "q": 1,
+      "ids": [
+        0,
+        1,
+        3
+      ],
+      "rtt_ms": 0,
+      "mbps_per_link": 1000,
+      "workers": 4,
+      "request_bytes": 171,
+      "response_bytes": 6480,
+      "relay_frame_bytes": 24,
+      "relay_ms": 3.100518,
+      "phase1_ms": 8.062115,
+      "prepare_ms": 0.0,
+      "phase2_ms": 0.0,
+      "combine_ms": 5.367168,
+      "phase1_per_process_ms": [
+        7.717219,
+        7.657369,
+        7.475364
+      ],
+      "online_wall_ms": 16.68181,
+      "role_wall_ms": 13.429283000000002,
+      "verify_ms": 3.97655,
+      "signature_bytes": 2348
+    },
+    {
+      "q": 2,
+      "ids": [
+        0,
+        2,
+        3
+      ],
+      "rtt_ms": 0,
+      "mbps_per_link": 1000,
+      "workers": 4,
+      "request_bytes": 171,
+      "response_bytes": 6480,
+      "relay_frame_bytes": 24,
+      "relay_ms": 6.416726000000001,
+      "phase1_ms": 8.174013,
+      "prepare_ms": 0.0,
+      "phase2_ms": 0.0,
+      "combine_ms": 5.655594,
+      "phase1_per_process_ms": [
+        7.815743,
+        7.441067,
+        6.489307
+      ],
+      "online_wall_ms": 20.443741,
+      "role_wall_ms": 13.829607,
+      "verify_ms": 3.887806,
+      "signature_bytes": 2348
+    },
+    {
+      "q": 3,
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "rtt_ms": 20,
+      "mbps_per_link": 100,
+      "workers": 4,
+      "request_bytes": 171,
+      "response_bytes": 6480,
+      "relay_frame_bytes": 24,
+      "relay_ms": 23.55505,
+      "phase1_ms": 8.794896,
+      "prepare_ms": 0.0,
+      "phase2_ms": 0.0,
+      "combine_ms": 4.530716,
+      "phase1_per_process_ms": [
+        7.49515,
+        7.093925,
+        7.641811
+      ],
+      "online_wall_ms": 37.059712,
+      "role_wall_ms": 13.325612,
+      "verify_ms": 3.336635,
+      "signature_bytes": 2348
+    },
+    {
+      "q": 4,
+      "ids": [
+        0,
+        1,
+        2
+      ],
+      "rtt_ms": 20,
+      "mbps_per_link": 100,
+      "workers": 4,
+      "request_bytes": 171,
+      "response_bytes": 6480,
+      "relay_frame_bytes": 24,
+      "relay_ms": 23.133184,
+      "phase1_ms": 9.025008,
+      "prepare_ms": 0.0,
+      "phase2_ms": 0.0,
+      "combine_ms": 4.30805,
+      "phase1_per_process_ms": [
+        8.604263,
+        8.560131,
+        7.917582
+      ],
+      "online_wall_ms": 36.587445,
+      "role_wall_ms": 13.333058,
+      "verify_ms": 3.118485,
+      "signature_bytes": 2348
+    },
+    {
+      "q": 5,
+      "ids": [
+        0,
+        1,
+        3
+      ],
+      "rtt_ms": null,
+      "mbps_per_link": null,
+      "workers": 4,
+      "request_bytes": 171,
+      "response_bytes": 6480,
+      "relay_frame_bytes": 0,
+      "relay_ms": 0.0,
+      "phase1_ms": 8.278311,
+      "prepare_ms": 0.0,
+      "phase2_ms": 0.0,
+      "combine_ms": 3.825022,
+      "phase1_per_process_ms": [
+        6.492261,
+        6.147745,
+        5.409021
+      ],
+      "online_wall_ms": 12.200499,
+      "role_wall_ms": 12.103333000000001,
+      "verify_ms": 3.85084,
+      "signature_bytes": 2348
+    },
+    {
+      "q": 6,
+      "ids": [
+        0,
+        2,
+        3
+      ],
+      "rtt_ms": 200,
+      "mbps_per_link": 20,
+      "workers": 4,
+      "request_bytes": 171,
+      "response_bytes": 6480,
+      "relay_frame_bytes": 24,
+      "relay_ms": 204.93861600000002,
+      "phase1_ms": 9.928402,
+      "prepare_ms": 0.0,
+      "phase2_ms": 0.0,
+      "combine_ms": 5.443043,
+      "phase1_per_process_ms": [
+        8.861812,
+        9.342657,
+        8.580217
+      ],
+      "online_wall_ms": 220.455569,
+      "role_wall_ms": 15.371445000000001,
+      "verify_ms": 3.500501,
+      "signature_bytes": 2348
+    },
+    {
+      "q": 7,
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "rtt_ms": 80,
+      "mbps_per_link": 100,
+      "workers": 4,
+      "request_bytes": 171,
+      "response_bytes": 6480,
+      "relay_frame_bytes": 24,
+      "relay_ms": 83.30953,
+      "phase1_ms": 8.190157,
+      "prepare_ms": 0.0,
+      "phase2_ms": 0.0,
+      "combine_ms": 4.856478,
+      "phase1_per_process_ms": [
+        7.81479,
+        7.341417,
+        7.02562
+      ],
+      "online_wall_ms": 96.489969,
+      "role_wall_ms": 13.046634999999998,
+      "verify_ms": 3.19465,
+      "signature_bytes": 2348
+    },
+    {
+      "q": 8,
+      "ids": [
+        0,
+        1,
+        2
+      ],
+      "rtt_ms": 80,
+      "mbps_per_link": 100,
+      "workers": 4,
+      "request_bytes": 171,
+      "response_bytes": 6480,
+      "relay_frame_bytes": 24,
+      "relay_ms": 83.717919,
+      "phase1_ms": 11.836219,
+      "prepare_ms": 0.0,
+      "phase2_ms": 0.0,
+      "combine_ms": 5.516473,
+      "phase1_per_process_ms": [
+        11.400421,
+        9.373573,
+        9.038287
+      ],
+      "online_wall_ms": 101.206405,
+      "role_wall_ms": 17.352692,
+      "verify_ms": 3.411978,
+      "signature_bytes": 2348
+    },
+    {
+      "q": 9,
+      "ids": [
+        0,
+        1,
+        3
+      ],
+      "rtt_ms": 20,
+      "mbps_per_link": 100,
+      "workers": 4,
+      "request_bytes": 171,
+      "response_bytes": 6480,
+      "relay_frame_bytes": 24,
+      "relay_ms": 23.347323,
+      "phase1_ms": 12.343715,
+      "prepare_ms": 0.0,
+      "phase2_ms": 0.0,
+      "combine_ms": 5.173592,
+      "phase1_per_process_ms": [
+        11.975439,
+        9.639364,
+        10.303056
+      ],
+      "online_wall_ms": 41.001976,
+      "role_wall_ms": 17.517307,
+      "verify_ms": 4.255521,
+      "signature_bytes": 2348
+    },
+    {
+      "q": 10,
+      "ids": [
+        0,
+        2,
+        3
+      ],
+      "rtt_ms": null,
+      "mbps_per_link": null,
+      "workers": 4,
+      "request_bytes": 171,
+      "response_bytes": 6480,
+      "relay_frame_bytes": 0,
+      "relay_ms": 0.0,
+      "phase1_ms": 7.947982,
+      "prepare_ms": 0.0,
+      "phase2_ms": 0.0,
+      "combine_ms": 3.743118,
+      "phase1_per_process_ms": [
+        7.441297,
+        7.484643,
+        7.120694
+      ],
+      "online_wall_ms": 11.786213,
+      "role_wall_ms": 11.691099999999999,
+      "verify_ms": 3.13461,
+      "signature_bytes": 2348
+    },
+    {
+      "q": 11,
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "rtt_ms": 200,
+      "mbps_per_link": 20,
+      "workers": 4,
+      "request_bytes": 171,
+      "response_bytes": 6480,
+      "relay_frame_bytes": 24,
+      "relay_ms": 204.243087,
+      "phase1_ms": 8.996454,
+      "prepare_ms": 0.0,
+      "phase2_ms": 0.0,
+      "combine_ms": 5.83605,
+      "phase1_per_process_ms": [
+        8.049736,
+        8.120262,
+        5.735844
+      ],
+      "online_wall_ms": 219.220389,
+      "role_wall_ms": 14.832504,
+      "verify_ms": 3.67898,
+      "signature_bytes": 2348
+    },
+    {
+      "q": 12,
+      "ids": [
+        0,
+        1,
+        2
+      ],
+      "rtt_ms": 80,
+      "mbps_per_link": 100,
+      "workers": 4,
+      "request_bytes": 171,
+      "response_bytes": 6480,
+      "relay_frame_bytes": 24,
+      "relay_ms": 83.284718,
+      "phase1_ms": 8.763363,
+      "prepare_ms": 0.0,
+      "phase2_ms": 0.0,
+      "combine_ms": 4.510646,
+      "phase1_per_process_ms": [
+        8.286503,
+        8.178991,
+        7.769202
+      ],
+      "online_wall_ms": 96.691908,
+      "role_wall_ms": 13.274009,
+      "verify_ms": 3.45995,
+      "signature_bytes": 2348
+    },
+    {
+      "q": 13,
+      "ids": [
+        0,
+        1,
+        3
+      ],
+      "rtt_ms": null,
+      "mbps_per_link": null,
+      "workers": 4,
+      "request_bytes": 171,
+      "response_bytes": 6480,
+      "relay_frame_bytes": 0,
+      "relay_ms": 0.0,
+      "phase1_ms": 8.728921,
+      "prepare_ms": 0.0,
+      "phase2_ms": 0.0,
+      "combine_ms": 3.974427,
+      "phase1_per_process_ms": [
+        7.248477,
+        8.03247,
+        7.377892
+      ],
+      "online_wall_ms": 12.810239,
+      "role_wall_ms": 12.703348,
+      "verify_ms": 3.288232,
+      "signature_bytes": 2348
+    },
+    {
+      "q": 14,
+      "ids": [
+        0,
+        2,
+        3
+      ],
+      "rtt_ms": null,
+      "mbps_per_link": null,
+      "workers": 4,
+      "request_bytes": 171,
+      "response_bytes": 6480,
+      "relay_frame_bytes": 0,
+      "relay_ms": 0.0,
+      "phase1_ms": 8.38445,
+      "prepare_ms": 0.0,
+      "phase2_ms": 0.0,
+      "combine_ms": 3.882839,
+      "phase1_per_process_ms": [
+        6.764817,
+        6.568781,
+        6.324423
+      ],
+      "online_wall_ms": 12.358768,
+      "role_wall_ms": 12.267289,
+      "verify_ms": 3.237996,
+      "signature_bytes": 2348
+    },
+    {
+      "q": 15,
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "rtt_ms": 0,
+      "mbps_per_link": 1000,
+      "workers": 4,
+      "request_bytes": 171,
+      "response_bytes": 6480,
+      "relay_frame_bytes": 24,
+      "relay_ms": 2.886907,
+      "phase1_ms": 9.361715,
+      "prepare_ms": 0.0,
+      "phase2_ms": 0.0,
+      "combine_ms": 3.693463,
+      "phase1_per_process_ms": [
+        7.182376,
+        6.713579,
+        5.634441
+      ],
+      "online_wall_ms": 16.050298,
+      "role_wall_ms": 13.055178,
+      "verify_ms": 3.331277,
+      "signature_bytes": 2348
+    },
+    {
+      "q": 16,
+      "ids": [
+        0,
+        1,
+        2
+      ],
+      "rtt_ms": null,
+      "mbps_per_link": null,
+      "workers": 4,
+      "request_bytes": 171,
+      "response_bytes": 6480,
+      "relay_frame_bytes": 0,
+      "relay_ms": 0.0,
+      "phase1_ms": 12.249983,
+      "prepare_ms": 0.0,
+      "phase2_ms": 0.0,
+      "combine_ms": 4.802948,
+      "phase1_per_process_ms": [
+        9.292666,
+        8.540826,
+        10.258638
+      ],
+      "online_wall_ms": 17.150587,
+      "role_wall_ms": 17.052931,
+      "verify_ms": 3.144324,
+      "signature_bytes": 2348
+    }
+  ]
+}

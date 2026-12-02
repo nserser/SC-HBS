@@ -1,0 +1,6 @@
+[package]
+name = "schbs-coded"
+version = "0.3.0"
+edition = "2024"
+[dependencies]
+schbs-core = { path = "../schbs-core" }

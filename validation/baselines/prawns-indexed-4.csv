@@ -1,0 +1,4 @@
+scheme,n,t,f,height,leaf,quorum,setup_ms,phase1_ms,prepare_ms,phase2_ms,combine_ms,verify_ms,public_bytes,private_crypto_bytes,response_bytes,signature_bytes
+prawns-indexed,4,3,1,5,0,7,135.170154,2.819753,0.000000,0.000000,0.146191,0.125539,1031192,1280,6432,2348
+prawns-indexed,4,3,1,5,1,11,135.170154,2.210525,0.000000,0.000000,0.243737,0.149095,1031192,1280,6432,2348
+prawns-indexed,4,3,1,5,2,13,135.170154,2.459029,0.000000,0.000000,0.130998,0.124377,1031192,1280,6432,2348

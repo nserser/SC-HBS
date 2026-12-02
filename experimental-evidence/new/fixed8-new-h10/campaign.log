@@ -1,0 +1,4 @@
+START haystack 8 10
+SETUP haystack 2836.370531
+PASS independent public transcript haystack 868 2508
+PASS haystack 32

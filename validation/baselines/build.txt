@@ -1,0 +1,5 @@
+   Compiling schbs-core v0.1.0 (/mnt/data/baselinework/schbs-v0.3/crates/schbs-core)
+   Compiling schbs-r2 v0.2.0 (/mnt/data/baselinework/schbs-v0.3/crates/schbs-r2)
+   Compiling schbs-coded v0.3.0 (/mnt/data/baselinework/schbs-v0.3/crates/schbs-coded)
+   Compiling schbs-baselines v0.4.0 (/mnt/data/baselinework/schbs-v0.3/crates/schbs-baselines)
+    Finished `release` profile [optimized] target(s) in 4.87s

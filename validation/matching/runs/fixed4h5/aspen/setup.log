@@ -1,0 +1,25 @@
+Trusted manifest pin: c66555bf5789532ee99ce980f01afa3d84a3d822bdd96d3fe3875641b8114cf1
+kernel_ms=28.766 total_ms=70.270
+	Command being timed: "/mnt/data/matchwork/schbs-v0.4/target/release/baseline-disk dealer aspen /tmp/matchedruns/fixed4h5/aspen/setup 4 3 1 5"
+	User time (seconds): 0.03
+	System time (seconds): 0.01
+	Percent of CPU this job got: 64%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.07
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 8080
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 2261
+	Voluntary context switches: 276
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 136
+	File system outputs: 8560
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

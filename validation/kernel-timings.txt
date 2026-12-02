@@ -1,0 +1,15 @@
+    Finished `release` profile [optimized] target(s) in 0.01s
+     Running `target/release/examples/kernels`
+PCLMULQDQ detected: true
+GF256 trial=0 backend=portable n=200000 ns_per_mul=426.7
+GF256 trial=0 backend=dispatch n=200000 ns_per_mul=26.7
+GF256 trial=1 backend=portable n=200000 ns_per_mul=459.4
+GF256 trial=1 backend=dispatch n=200000 ns_per_mul=24.2
+GF256 trial=2 backend=portable n=200000 ns_per_mul=403.9
+GF256 trial=2 backend=dispatch n=200000 ns_per_mul=28.9
+coded trial=0 backend=direct n=100 us_per_chain=976.26
+coded trial=0 backend=fused n=100 us_per_chain=75.26
+coded trial=1 backend=direct n=100 us_per_chain=988.35
+coded trial=1 backend=fused n=100 us_per_chain=68.91
+coded trial=2 backend=direct n=100 us_per_chain=926.25
+coded trial=2 backend=fused n=100 us_per_chain=73.83

@@ -1,0 +1,160 @@
+START coded 8 5
+SETUP coded 894.800484
+TRIAL coded resident 0 24.13
+TRIAL coded fresh 1 34.14
+TRIAL coded light 2 34.23
+TRIAL coded light 3 32.58
+TRIAL coded resident 4 19.68
+TRIAL coded fresh 5 36.41
+TRIAL coded light 6 31.16
+TRIAL coded resident 7 22.85
+TRIAL coded fresh 8 34.26
+TRIAL coded fresh 9 43.25
+TRIAL coded resident 10 19.34
+TRIAL coded light 11 32.99
+TRIAL coded light 12 35.86
+TRIAL coded resident 13 19.13
+TRIAL coded fresh 14 33.34
+Independent Python: authenticated 6 coded openings, reconstructed 67 cut values (direct=fused), byte-exact 2348-byte native signature
+START r2 8 5
+SETUP r2 89.664143
+TRIAL r2 light 0 46.0
+TRIAL r2 resident 1 18.56
+TRIAL r2 resident-reverify 2 17.55
+TRIAL r2 fresh 3 41.36
+TRIAL r2 fresh 4 43.59
+TRIAL r2 light 5 40.03
+TRIAL r2 resident-reverify 6 22.58
+TRIAL r2 resident 7 19.78
+TRIAL r2 light 8 48.61
+TRIAL r2 fresh 9 49.43
+TRIAL r2 resident-reverify 10 18.9
+TRIAL r2 resident 11 17.63
+TRIAL r2 resident 12 16.46
+TRIAL r2 resident-reverify 13 19.55
+TRIAL r2 fresh 14 38.29
+TRIAL r2 light 15 38.21
+TRIAL r2 light 16 37.86
+TRIAL r2 resident-reverify 17 22.47
+TRIAL r2 resident 18 19.66
+TRIAL r2 fresh 19 37.91
+Independent Python: authenticated 6 receipts, 6 multiproofs, reconstructed R and 67 cut values, byte-exact 2348-byte native signature
+START aspen 8 5
+SETUP aspen 110.40097
+TRIAL aspen resident 0 8.0
+TRIAL aspen fresh 1 21.29
+TRIAL aspen resident 2 15.61
+TRIAL aspen fresh 3 22.23
+TRIAL aspen fresh 4 19.42
+TRIAL aspen resident 5 8.3
+TRIAL aspen resident 6 8.11
+TRIAL aspen fresh 7 20.68
+TRIAL aspen fresh 8 20.27
+TRIAL aspen resident 9 8.32
+PASS independent public transcript aspen 9 2348
+START haystack 8 5
+SETUP haystack 107.870196
+TRIAL haystack resident 0 17.69
+TRIAL haystack fresh 1 53.89
+TRIAL haystack resident 2 24.11
+TRIAL haystack fresh 3 39.02
+TRIAL haystack fresh 4 50.46
+TRIAL haystack resident 5 21.38
+TRIAL haystack resident 6 15.73
+TRIAL haystack fresh 7 59.55
+TRIAL haystack fresh 8 47.54
+TRIAL haystack resident 9 16.9
+PASS independent public transcript haystack 9 2348
+START prawns 8 5
+SETUP prawns 567.82543
+TRIAL prawns resident 0 9.1
+TRIAL prawns fresh 1 20.39
+TRIAL prawns resident 2 13.67
+TRIAL prawns fresh 3 28.17
+TRIAL prawns fresh 4 18.79
+TRIAL prawns resident 5 13.03
+TRIAL prawns resident 6 8.68
+TRIAL prawns fresh 7 28.47
+TRIAL prawns fresh 8 25.06
+TRIAL prawns resident 9 10.02
+PASS independent public transcript prawns 9 2348
+START prawns-indexed 8 5
+SETUP prawns-indexed 521.103127
+TRIAL prawns-indexed resident 0 7.37
+TRIAL prawns-indexed fresh 1 29.02
+TRIAL prawns-indexed resident 2 13.8
+TRIAL prawns-indexed fresh 3 21.07
+TRIAL prawns-indexed fresh 4 62.34
+TRIAL prawns-indexed resident 5 20.13
+TRIAL prawns-indexed resident 6 12.94
+TRIAL prawns-indexed fresh 7 26.91
+TRIAL prawns-indexed fresh 8 21.77
+TRIAL prawns-indexed resident 9 8.3
+PASS independent public transcript prawns-indexed 9 2348
+START aspen-stream 40 10
+SETUP aspen-stream 12763.223123
+TRIAL aspen-stream resident 0 70.6
+TRIAL aspen-stream fresh 1 216.4
+TRIAL aspen-stream resident 2 44.5
+TRIAL aspen-stream fresh 3 222.29
+TRIAL aspen-stream fresh 4 227.39
+TRIAL aspen-stream resident 5 74.88
+TRIAL aspen-stream resident 6 43.14
+TRIAL aspen-stream fresh 7 248.49
+TRIAL aspen-stream fresh 8 232.98
+TRIAL aspen-stream resident 1023 68.55
+PASS independent public transcript aspen-stream 1023 2508
+START haystack-designated 40 10
+SETUP haystack-designated 15219.732576
+TRIAL haystack-designated resident 0 124.17
+TRIAL haystack-designated fresh 1 398.32
+TRIAL haystack-designated resident 2 110.64
+TRIAL haystack-designated fresh 3 456.64
+TRIAL haystack-designated fresh 4 391.24
+TRIAL haystack-designated resident 5 107.26
+TRIAL haystack-designated resident 6 89.19
+TRIAL haystack-designated fresh 7 427.15
+TRIAL haystack-designated fresh 8 448.48
+TRIAL haystack-designated resident 1023 127.64
+PASS independent public transcript haystack-designated 1023 2508
+START r2 40 10
+SETUP r2 17719.821155
+TRIAL r2 light 0 259.08
+TRIAL r2 resident 1 91.35
+TRIAL r2 resident-reverify 2 84.26
+TRIAL r2 fresh 3 176.23
+TRIAL r2 fresh 4 169.64
+TRIAL r2 light 5 189.53
+TRIAL r2 resident-reverify 6 79.85
+TRIAL r2 resident 7 76.38
+TRIAL r2 light 8 151.04
+TRIAL r2 fresh 9 159.27
+TRIAL r2 resident-reverify 10 80.85
+TRIAL r2 resident 11 76.38
+TRIAL r2 resident 12 77.14
+TRIAL r2 resident-reverify 13 86.26
+TRIAL r2 fresh 14 170.04
+TRIAL r2 light 15 161.15
+TRIAL r2 light 16 225.17
+TRIAL r2 resident-reverify 17 88.5
+TRIAL r2 resident 18 90.77
+TRIAL r2 fresh 1023 173.35
+Independent Python: authenticated 30 receipts, 30 multiproofs, reconstructed R and 67 cut values, byte-exact 2508-byte native signature
+START coded 40 10
+SETUP coded 123726.625143
+TRIAL coded resident 0 71.87
+TRIAL coded fresh 1 116.29
+TRIAL coded light 2 123.34
+TRIAL coded light 3 103.23
+TRIAL coded resident 4 67.85
+TRIAL coded fresh 5 111.8
+TRIAL coded light 6 120.42
+TRIAL coded resident 7 67.89
+TRIAL coded fresh 8 110.19
+TRIAL coded fresh 9 114.68
+TRIAL coded resident 10 74.42
+TRIAL coded light 11 109.0
+TRIAL coded light 12 110.68
+TRIAL coded resident 13 69.82
+TRIAL coded fresh 1023 109.91
+Independent Python: authenticated 30 coded openings, reconstructed 67 cut values (direct=fused), byte-exact 2508-byte native signature

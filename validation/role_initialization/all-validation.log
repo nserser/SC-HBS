@@ -1,0 +1,798 @@
+    Checking schbs-core v0.1.0 (/mnt/data/rolework/schbs-v0.6/crates/schbs-core)
+    Checking schbs-coded v0.3.0 (/mnt/data/rolework/schbs-v0.6/crates/schbs-coded)
+    Checking schbs-r2 v0.2.0 (/mnt/data/rolework/schbs-v0.6/crates/schbs-r2)
+    Finished `release` profile [optimized] target(s) in 0.95s
+    Checking schbs-core v0.1.0 (/mnt/data/rolework/schbs-v0.6/crates/schbs-core)
+    Checking schbs-coded v0.3.0 (/mnt/data/rolework/schbs-v0.6/crates/schbs-coded)
+    Checking schbs-r2 v0.2.0 (/mnt/data/rolework/schbs-v0.6/crates/schbs-r2)
+    Checking schbs-cli v0.1.0 (/mnt/data/rolework/schbs-v0.6/crates/schbs-cli)
+    Checking schbs-baselines v0.4.0 (/mnt/data/rolework/schbs-v0.6/crates/schbs-baselines)
+warning: the following explicit lifetimes could be elided: 'a
+   --> crates/schbs-baselines/src/lib.rs:180:12
+    |
+180 | fn collect<'a>(c: Config, q: usize, j: u64, s: &'a [Share], len: usize) -> Result<Vec<&'a Share>> {
+    |            ^^                                   ^^                                     ^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#needless_lifetimes
+    = note: `#[warn(clippy::needless_lifetimes)]` on by default
+help: elide the lifetimes
+    |
+180 - fn collect<'a>(c: Config, q: usize, j: u64, s: &'a [Share], len: usize) -> Result<Vec<&'a Share>> {
+180 + fn collect(c: Config, q: usize, j: u64, s: &[Share], len: usize) -> Result<Vec<&Share>> {
+    |
+
+warning: manual implementation of `.is_multiple_of()`
+  --> crates/schbs-baselines/src/disk.rs:33:8
+   |
+33 |     if b.len() % 32 != 0 {
+   |        ^^^^^^^^^^^^^^^^^ help: replace with: `!b.len().is_multiple_of(32)`
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#manual_is_multiple_of
+   = note: `#[warn(clippy::manual_is_multiple_of)]` on by default
+
+warning: using `chunks_exact` with a constant chunk size
+  --> crates/schbs-baselines/src/disk.rs:36:10
+   |
+36 |     Ok(b.chunks_exact(32).map(|x| x.try_into().unwrap()).collect())
+   |          ^^^^^^^^^^^^^^^^ help: consider using `as_chunks` instead: `as_chunks::<32>().0.iter()`
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#chunks_exact_to_as_chunks
+   = note: `#[warn(clippy::chunks_exact_to_as_chunks)]` on by default
+
+warning: using `chunks_exact` with a constant chunk size
+   --> crates/schbs-baselines/src/disk.rs:277:34
+    |
+277 | ...                   .chunks_exact(32)
+    |                        ^^^^^^^^^^^^^^^^ help: consider using `as_chunks` instead: `as_chunks::<32>().0.iter()`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#chunks_exact_to_as_chunks
+
+warning: unneeded late initialization
+   --> crates/schbs-baselines/src/disk.rs:484:5
+    |
+484 |     let words;
+    |     ^^^^^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#needless_late_init
+    = note: `#[warn(clippy::needless_late_init)]` on by default
+help: move the declaration `words` here and remove the assignments from the branches
+    |
+484 ~     
+485 ~     let words = if m.s.hay() {
+486 |         let k = private_record(dir, 0, 32)?;
+...
+491 |         }
+492 ~         v
+493 |     } else if m.s == Scheme::Aspen {
+494 |         let data = private_record(dir, (q * c.cells() * 32) as u64, c.cells() * 32)?;
+495 ~         ds(c, id, q, &ZERO, msg)
+496 |             .iter()
+...
+505 |             })
+506 ~             .collect()
+507 |     } else {
+...
+528 |             .collect::<Vec<_>>();
+529 ~         ds(c, id, q, &ZERO, msg)
+530 |             .iter()
+...
+568 |             })
+569 ~             .collect()
+570 ~     };
+    |
+
+warning: using `chunks_exact` with a constant chunk size
+   --> crates/schbs-baselines/src/disk.rs:522:14
+    |
+522 |             .chunks_exact(40)
+    |              ^^^^^^^^^^^^^^^^ help: consider using `as_chunks` instead: `as_chunks::<40>().0.iter()`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#chunks_exact_to_as_chunks
+
+warning: manual implementation of `.is_multiple_of()`
+  --> crates/schbs-baselines/src/disk_state.rs:43:8
+   |
+43 |     if s.len() % 2 != 0 {
+   |        ^^^^^^^^^^^^^^^^ help: replace with: `!s.len().is_multiple_of(2)`
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#manual_is_multiple_of
+
+warning: `schbs-baselines` (lib) generated 7 warnings (run `cargo clippy --fix --lib -p schbs-baselines -- ` to apply 7 suggestions)
+warning: using `chunks_exact` with a constant chunk size
+    --> crates/schbs-baselines/src/disk.rs:1012:22
+     |
+1012 |                     .chunks_exact(40)
+     |                      ^^^^^^^^^^^^^^^^ help: consider using `as_chunks` instead: `as_chunks::<40>().0.iter()`
+     |
+     = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#chunks_exact_to_as_chunks
+
+warning: `schbs-baselines` (lib test) generated 8 warnings (7 duplicates) (run `cargo clippy --fix --lib -p schbs-baselines --tests -- ` to apply 1 suggestion)
+    Finished `release` profile [optimized] target(s) in 0.79s
+=== Workspace tests: legacy ===
+   Compiling schbs-core v0.1.0 (/mnt/data/rolework/schbs-v0.6/crates/schbs-core)
+   Compiling schbs-coded v0.3.0 (/mnt/data/rolework/schbs-v0.6/crates/schbs-coded)
+   Compiling schbs-r2 v0.2.0 (/mnt/data/rolework/schbs-v0.6/crates/schbs-r2)
+   Compiling schbs-baselines v0.4.0 (/mnt/data/rolework/schbs-v0.6/crates/schbs-baselines)
+   Compiling schbs-cli v0.1.0 (/mnt/data/rolework/schbs-v0.6/crates/schbs-cli)
+    Finished `release` profile [optimized] target(s) in 32.34s
+     Running unittests src/lib.rs (target/release/build/schbs-baselines/49364c274c7feb2d/out/schbs_baselines-49364c274c7feb2d)
+
+running 12 tests
+test disk::tests::stream_aspen_sign ... ok
+
+running 1 test
+
+running 1 test
+test disk_state::tests::before_after_commit_and_restart ... ok
+test disk_state::tests::crash_child ... ok
+test tests::aspen_correctness ... ok
+test disk::tests::haystack_context_supersession_and_burn ... ok
+test tests::hmac_known_answer ... ok
+test tests::limits ... ok
+test tests::haystack_shards_and_state ... ok
+test tests::prawns_pair_masks_and_state ... ok
+test disk::tests::prawns_preselection_matches_reference ... ok
+test tests::prawns_indexed_and_master_identity ... ok
+test disk::tests::disk_roundtrip_and_state ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.10s
+
+     Running unittests src/bin/baseline-disk.rs (target/release/build/schbs-baselines/36329537ab126621/out/baseline_disk-36329537ab126621)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/release/build/schbs-baselines/fba66f51c6ad0329/out/schbs_baselines-fba66f51c6ad0329)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/release/build/schbs-cli/ec16f3993629fa4d/out/schbs_cli-ec16f3993629fa4d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/release/build/schbs-coded/ccafe6d90d0d319f/out/schbs_coded-ccafe6d90d0d319f)
+
+running 5 tests
+test state::crash_tests::crash_child ... ok
+test linear::tests::matrix_matches_scalar ... ok
+test tests::raw_address_equivalence ... ok
+
+running 1 test
+
+running 1 test
+test state::crash_tests::process_death_before_and_after_commit ... ok
+test repository::reference_profile_test::full_reference_parameters_last_leaf ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.32s
+
+     Running unittests src/main.rs (target/release/build/schbs-coded/9167fcacb435d234/out/schbs_coded-9167fcacb435d234)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/end_to_end.rs (target/release/build/schbs-coded/47843bc7f4eb28a2/out/end_to_end-47843bc7f4eb28a2)
+
+running 3 tests
+test malformed_opening_smoke ... ok
+test full_protocol_adversarial ... ok
+test all_native_widths_and_cross_setup ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 12.93s
+
+     Running unittests src/lib.rs (target/release/build/schbs-core/6bd883e68732d6c6/out/schbs_core-6bd883e68732d6c6)
+
+running 1 test
+test role_index::tests::index_exact_binding ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/foundation.rs (target/release/build/schbs-core/e90cd37ec317c65f/out/foundation-e90cd37ec317c65f)
+
+running 17 tests
+test digits_and_checksum ... ok
+test domain_shape ... ok
+test domain_all_families ... ok
+test field_boundaries ... ok
+test embeddings ... ok
+test free_xor_identity_all_code_positions ... ok
+test dealer_rng_native_cells ... ok
+test interpolation_and_systematic ... ok
+test inverse9_all ... ok
+test native_lengths_and_rejection ... ok
+test bch_structure ... ok
+test os_random_smoke ... ok
+test sha_known ... ok
+test thresholds_and_state ... ok
+test scalar_sharing_30_of_40 ... ok
+test fused_equals_direct ... ok
+test gf256_differential ... ok
+
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/lib.rs (target/release/build/schbs-r2/192e3fca91f76f4e/out/schbs_r2-192e3fca91f76f4e)
+
+running 2 tests
+test state::crash_tests::crash_child ... ok
+
+running 1 test
+
+running 1 test
+test state::crash_tests::process_death_before_and_after_commit ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/main.rs (target/release/build/schbs-r2/6c8201f2f2f7e74a/out/schbs_r2-6c8201f2f2f7e74a)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/end_to_end.rs (target/release/build/schbs-r2/cfa717ce5e38aadd/out/end_to_end-cfa717ce5e38aadd)
+
+running 6 tests
+test bounded_parser_mutation_smoke ... ok
+test concurrent_conflicting_authorization ... ok
+test full_protocol_adversarial ... ok
+test mixed_receipts_with_r_greater_than_t ... ok
+test reference_committee_h5 ... ok
+test width_and_distinct_threshold_profiles ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.23s
+
+   Doc-tests schbs_baselines
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests schbs_coded
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests schbs_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests schbs_r2
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+=== Workspace tests: fetched ===
+    Finished `release` profile [optimized] target(s) in 0.02s
+     Running unittests src/lib.rs (target/release/build/schbs-baselines/49364c274c7feb2d/out/schbs_baselines-49364c274c7feb2d)
+
+running 12 tests
+test disk::tests::stream_aspen_sign ... ok
+
+running 1 test
+test disk::tests::haystack_context_supersession_and_burn ... ok
+
+running 1 test
+test disk_state::tests::crash_child ... ok
+test disk_state::tests::before_after_commit_and_restart ... ok
+test tests::aspen_correctness ... ok
+test tests::hmac_known_answer ... ok
+test tests::limits ... ok
+test tests::haystack_shards_and_state ... ok
+test disk::tests::prawns_preselection_matches_reference ... ok
+test tests::prawns_pair_masks_and_state ... ok
+test tests::prawns_indexed_and_master_identity ... ok
+test disk::tests::disk_roundtrip_and_state ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.80s
+
+     Running unittests src/bin/baseline-disk.rs (target/release/build/schbs-baselines/36329537ab126621/out/baseline_disk-36329537ab126621)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/release/build/schbs-baselines/fba66f51c6ad0329/out/schbs_baselines-fba66f51c6ad0329)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/release/build/schbs-cli/ec16f3993629fa4d/out/schbs_cli-ec16f3993629fa4d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/release/build/schbs-coded/ccafe6d90d0d319f/out/schbs_coded-ccafe6d90d0d319f)
+
+running 5 tests
+test linear::tests::matrix_matches_scalar ... ok
+test state::crash_tests::crash_child ... ok
+test tests::raw_address_equivalence ... ok
+
+running 1 test
+
+running 1 test
+test state::crash_tests::process_death_before_and_after_commit ... ok
+test repository::reference_profile_test::full_reference_parameters_last_leaf ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.46s
+
+     Running unittests src/main.rs (target/release/build/schbs-coded/9167fcacb435d234/out/schbs_coded-9167fcacb435d234)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/end_to_end.rs (target/release/build/schbs-coded/47843bc7f4eb28a2/out/end_to_end-47843bc7f4eb28a2)
+
+running 3 tests
+test malformed_opening_smoke ... ok
+test full_protocol_adversarial ... ok
+test all_native_widths_and_cross_setup ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.78s
+
+     Running unittests src/lib.rs (target/release/build/schbs-core/6bd883e68732d6c6/out/schbs_core-6bd883e68732d6c6)
+
+running 1 test
+test role_index::tests::index_exact_binding ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/foundation.rs (target/release/build/schbs-core/e90cd37ec317c65f/out/foundation-e90cd37ec317c65f)
+
+running 17 tests
+test dealer_rng_native_cells ... ok
+test digits_and_checksum ... ok
+test domain_all_families ... ok
+test domain_shape ... ok
+test field_boundaries ... ok
+test free_xor_identity_all_code_positions ... ok
+test embeddings ... ok
+test interpolation_and_systematic ... ok
+test inverse9_all ... ok
+test bch_structure ... ok
+test gf256_differential ... ok
+test native_lengths_and_rejection ... ok
+test os_random_smoke ... ok
+test thresholds_and_state ... ok
+test sha_known ... ok
+test scalar_sharing_30_of_40 ... ok
+test fused_equals_direct ... ok
+
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running unittests src/lib.rs (target/release/build/schbs-r2/192e3fca91f76f4e/out/schbs_r2-192e3fca91f76f4e)
+
+running 2 tests
+test state::crash_tests::crash_child ... ok
+
+running 1 test
+
+running 1 test
+test state::crash_tests::process_death_before_and_after_commit ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running unittests src/main.rs (target/release/build/schbs-r2/6c8201f2f2f7e74a/out/schbs_r2-6c8201f2f2f7e74a)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/end_to_end.rs (target/release/build/schbs-r2/cfa717ce5e38aadd/out/end_to_end-cfa717ce5e38aadd)
+
+running 6 tests
+test bounded_parser_mutation_smoke ... ok
+test concurrent_conflicting_authorization ... ok
+test full_protocol_adversarial ... ok
+test mixed_receipts_with_r_greater_than_t ... ok
+test width_and_distinct_threshold_profiles ... ok
+test reference_committee_h5 ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.39s
+
+   Doc-tests schbs_baselines
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests schbs_coded
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests schbs_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests schbs_r2
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+=== Workspace tests: prefix ===
+    Finished `release` profile [optimized] target(s) in 0.01s
+     Running unittests src/lib.rs (target/release/build/schbs-baselines/49364c274c7feb2d/out/schbs_baselines-49364c274c7feb2d)
+
+running 12 tests
+test disk::tests::stream_aspen_sign ... ok
+
+running 1 test
+
+running 1 test
+test disk_state::tests::before_after_commit_and_restart ... ok
+test disk_state::tests::crash_child ... ok
+test disk::tests::haystack_context_supersession_and_burn ... ok
+test tests::aspen_correctness ... ok
+test tests::hmac_known_answer ... ok
+test tests::limits ... ok
+test tests::haystack_shards_and_state ... ok
+test disk::tests::prawns_preselection_matches_reference ... ok
+test tests::prawns_pair_masks_and_state ... ok
+test tests::prawns_indexed_and_master_identity ... ok
+test disk::tests::disk_roundtrip_and_state ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.60s
+
+     Running unittests src/bin/baseline-disk.rs (target/release/build/schbs-baselines/36329537ab126621/out/baseline_disk-36329537ab126621)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/release/build/schbs-baselines/fba66f51c6ad0329/out/schbs_baselines-fba66f51c6ad0329)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/release/build/schbs-cli/ec16f3993629fa4d/out/schbs_cli-ec16f3993629fa4d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/release/build/schbs-coded/ccafe6d90d0d319f/out/schbs_coded-ccafe6d90d0d319f)
+
+running 5 tests
+test state::crash_tests::crash_child ... ok
+test linear::tests::matrix_matches_scalar ... ok
+test tests::raw_address_equivalence ... ok
+
+running 1 test
+
+running 1 test
+test state::crash_tests::process_death_before_and_after_commit ... ok
+test repository::reference_profile_test::full_reference_parameters_last_leaf ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.27s
+
+     Running unittests src/main.rs (target/release/build/schbs-coded/9167fcacb435d234/out/schbs_coded-9167fcacb435d234)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/end_to_end.rs (target/release/build/schbs-coded/47843bc7f4eb28a2/out/end_to_end-47843bc7f4eb28a2)
+
+running 3 tests
+test malformed_opening_smoke ... ok
+test full_protocol_adversarial ... ok
+test all_native_widths_and_cross_setup ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.07s
+
+     Running unittests src/lib.rs (target/release/build/schbs-core/6bd883e68732d6c6/out/schbs_core-6bd883e68732d6c6)
+
+running 1 test
+test role_index::tests::index_exact_binding ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/foundation.rs (target/release/build/schbs-core/e90cd37ec317c65f/out/foundation-e90cd37ec317c65f)
+
+running 17 tests
+test digits_and_checksum ... ok
+test domain_shape ... ok
+test domain_all_families ... ok
+test field_boundaries ... ok
+test dealer_rng_native_cells ... ok
+test embeddings ... ok
+test free_xor_identity_all_code_positions ... ok
+test interpolation_and_systematic ... ok
+test inverse9_all ... ok
+test native_lengths_and_rejection ... ok
+test os_random_smoke ... ok
+test scalar_sharing_30_of_40 ... ok
+test sha_known ... ok
+test thresholds_and_state ... ok
+test bch_structure ... ok
+test gf256_differential ... ok
+test fused_equals_direct ... ok
+
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/lib.rs (target/release/build/schbs-r2/192e3fca91f76f4e/out/schbs_r2-192e3fca91f76f4e)
+
+running 2 tests
+test state::crash_tests::crash_child ... ok
+
+running 1 test
+
+running 1 test
+test state::crash_tests::process_death_before_and_after_commit ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/main.rs (target/release/build/schbs-r2/6c8201f2f2f7e74a/out/schbs_r2-6c8201f2f2f7e74a)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/end_to_end.rs (target/release/build/schbs-r2/cfa717ce5e38aadd/out/end_to_end-cfa717ce5e38aadd)
+
+running 6 tests
+test bounded_parser_mutation_smoke ... ok
+test concurrent_conflicting_authorization ... ok
+test mixed_receipts_with_r_greater_than_t ... ok
+test full_protocol_adversarial ... ok
+test reference_committee_h5 ... ok
+test width_and_distinct_threshold_profiles ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.44s
+
+   Doc-tests schbs_baselines
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests schbs_coded
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests schbs_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests schbs_r2
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Compiling schbs-cli v0.1.0 (/mnt/data/rolework/schbs-v0.6/crates/schbs-cli)
+   Compiling schbs-baselines v0.4.0 (/mnt/data/rolework/schbs-v0.6/crates/schbs-baselines)
+    Finished `release` profile [optimized] target(s) in 5.12s
+    Finished `release` profile [optimized] target(s) in 0.00s
+    Finished `release` profile [optimized] target(s) in 0.01s
+     Running unittests src/lib.rs (target/release/build/schbs-baselines/49364c274c7feb2d/out/schbs_baselines-49364c274c7feb2d)
+
+running 12 tests
+test disk::tests::stream_aspen_sign ... ok
+
+running 1 test
+
+running 1 test
+test disk_state::tests::before_after_commit_and_restart ... ok
+test disk_state::tests::crash_child ... ok
+test disk::tests::haystack_context_supersession_and_burn ... ok
+test tests::aspen_correctness ... ok
+test tests::hmac_known_answer ... ok
+test tests::limits ... ok
+test tests::haystack_shards_and_state ... ok
+test disk::tests::prawns_preselection_matches_reference ... ok
+test tests::prawns_pair_masks_and_state ... ok
+test tests::prawns_indexed_and_master_identity ... ok
+test disk::tests::disk_roundtrip_and_state ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.62s
+
+     Running unittests src/bin/baseline-disk.rs (target/release/build/schbs-baselines/36329537ab126621/out/baseline_disk-36329537ab126621)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/release/build/schbs-baselines/fba66f51c6ad0329/out/schbs_baselines-fba66f51c6ad0329)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/release/build/schbs-cli/ec16f3993629fa4d/out/schbs_cli-ec16f3993629fa4d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/release/build/schbs-coded/ccafe6d90d0d319f/out/schbs_coded-ccafe6d90d0d319f)
+
+running 5 tests
+test state::crash_tests::crash_child ... ok
+test linear::tests::matrix_matches_scalar ... ok
+test tests::raw_address_equivalence ... ok
+
+running 1 test
+
+running 1 test
+test state::crash_tests::process_death_before_and_after_commit ... ok
+test repository::reference_profile_test::full_reference_parameters_last_leaf ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.89s
+
+     Running unittests src/main.rs (target/release/build/schbs-coded/9167fcacb435d234/out/schbs_coded-9167fcacb435d234)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/end_to_end.rs (target/release/build/schbs-coded/47843bc7f4eb28a2/out/end_to_end-47843bc7f4eb28a2)
+
+running 3 tests
+test malformed_opening_smoke ... ok
+test full_protocol_adversarial ... ok
+test all_native_widths_and_cross_setup ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.81s
+
+     Running unittests src/lib.rs (target/release/build/schbs-core/6bd883e68732d6c6/out/schbs_core-6bd883e68732d6c6)
+
+running 1 test
+test role_index::tests::index_exact_binding ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/foundation.rs (target/release/build/schbs-core/e90cd37ec317c65f/out/foundation-e90cd37ec317c65f)
+
+running 17 tests
+test digits_and_checksum ... ok
+test domain_shape ... ok
+test domain_all_families ... ok
+test field_boundaries ... ok
+test dealer_rng_native_cells ... ok
+test free_xor_identity_all_code_positions ... ok
+test embeddings ... ok
+test interpolation_and_systematic ... ok
+test inverse9_all ... ok
+test native_lengths_and_rejection ... ok
+test os_random_smoke ... ok
+test bch_structure ... ok
+test sha_known ... ok
+test thresholds_and_state ... ok
+test scalar_sharing_30_of_40 ... ok
+test gf256_differential ... ok
+test fused_equals_direct ... ok
+
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/lib.rs (target/release/build/schbs-r2/192e3fca91f76f4e/out/schbs_r2-192e3fca91f76f4e)
+
+running 2 tests
+test state::crash_tests::crash_child ... ok
+
+running 1 test
+
+running 1 test
+test state::crash_tests::process_death_before_and_after_commit ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running unittests src/main.rs (target/release/build/schbs-r2/6c8201f2f2f7e74a/out/schbs_r2-6c8201f2f2f7e74a)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/end_to_end.rs (target/release/build/schbs-r2/cfa717ce5e38aadd/out/end_to_end-cfa717ce5e38aadd)
+
+running 6 tests
+test bounded_parser_mutation_smoke ... ok
+test concurrent_conflicting_authorization ... ok
+test mixed_receipts_with_r_greater_than_t ... ok
+test full_protocol_adversarial ... ok
+test width_and_distinct_threshold_profiles ... ok
+test reference_committee_h5 ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.35s
+
+   Doc-tests schbs_baselines
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests schbs_coded
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests schbs_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests schbs_r2
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+PASS: independent Rabin irreducibility certificates for both field polynomials
+PASS: 262144 exhaustive GF(512) products
+Runtime x86 PCLMULQDQ: true
+PASS: BCH 234-degree binary generator, 56 roots, 256 independent systematic rows, no zero columns
+PASS: Rust/Python differential vectors {'mul256': 64, 'bch': 64, 'digits': 256, 'domain': 64, 'generator': 1, 'acceleration': 1}
+PASS: RFC 8554 Appendix F Test Case 2 full top-level LMS public key, h=10,w=4
+PASS: w=1, complete Rust/Python identical key and signature (8684 bytes); both verify, tampering rejected
+PASS: w=2, complete Rust/Python identical key and signature (4460 bytes); both verify, tampering rejected
+PASS: w=4, complete Rust/Python identical key and signature (2348 bytes); both verify, tampering rejected
+PASS: w=8, complete Rust/Python identical key and signature (1292 bytes); both verify, tampering rejected
+ALL DIFFERENTIAL CHECKS PASSED
+Independent Python: authenticated 30 coded openings, reconstructed 67 cut values (direct=fused), byte-exact 2348-byte native signature
+Valid native LMS signature
+PASS: coded-h5-N40 independent Python and all three Rust combination paths byte identical
+Independent Python: authenticated 3 coded openings, reconstructed 67 cut values (direct=fused), byte-exact 2508-byte native signature
+Valid native LMS signature
+PASS: coded-h10-N4 independent Python and all three Rust combination paths byte identical
+Independent Python: authenticated 30 receipts, 30 multiproofs, reconstructed R and 67 cut values, byte-exact 2508-byte native signature
+PASS: inherited R2 public reference fixture
+PASS: 38 independent LMS verifications and altered-message rejections
+N,t,f,L,coalitions,haystack_min_per_coalition,haystack_min_D_for_L_each,smallest_RFC_height,prawns_per_leaf_keys_bytes,prawns_indexed_keys_bytes,prawns_independent_keys_bytes,aspen_private_bytes
+4,3,1,32,4,8,128,10,1280,1280,40960,4116480
+4,3,1,1024,4,256,4096,15,1280,1280,1310720,131727360
+8,6,2,32,28,1,896,10,9216,9216,294912,8232960
+8,6,2,1024,28,36,28672,15,9216,9216,9437184,263454720
+12,9,3,32,220,0,7040,15,72192,72192,2310144,12349440
+12,9,3,1024,220,4,225280,20,72192,72192,73924608,395182080
+16,12,4,32,1820,0,58240,20,714752,714752,22872064,16465920
+16,12,4,1024,1820,0,1863680,25,714752,714752,731906048,526909440
+24,18,6,32,134596,0,4307072,25,77563392,77563392,2482028544,24698880
+24,18,6,1024,134596,0,137826304,outside-RFC-profile,77563392,77563392,79424913408,790364160
+40,30,10,32,847660528,0,27125136896,outside-RFC-profile,813754208000,813754208000,26040134656000,41164800
+40,30,10,1024,847660528,0,868004380672,outside-RFC-profile,813754208000,813754208000,833284308992000,1317273600
+PASS independent native signatures 641
+Independent Python: authenticated 30 coded openings, reconstructed 67 cut values (direct=fused), byte-exact 2508-byte native signature
+Independent Python: authenticated 30 receipts, 30 multiproofs, reconstructed R and 67 cut values, byte-exact 2508-byte native signature
+PASS independent public transcript aspen 0 2348
+PASS independent public transcript aspen-stream 0 2348
+PASS independent public transcript haystack 0 2348
+PASS independent public transcript prawns 0 2348
+PASS independent public transcript prawns-indexed 0 2348
+PASS independent public transcript aspen-stream 1023 2508
+PASS independent public transcript haystack-designated 1023 2508
+    Finished `release` profile [optimized] target(s) in 0.00s
+legacy normal 5601 full SHA-256 digests passed 41ccef352729054c0920de47aae971b29d32132c7b1e5b2336d55d639ad1c720
+fetched normal 5601 full SHA-256 digests passed 41ccef352729054c0920de47aae971b29d32132c7b1e5b2336d55d639ad1c720
+prefix normal 5601 full SHA-256 digests passed 41ccef352729054c0920de47aae971b29d32132c7b1e5b2336d55d639ad1c720
+prefix generic-x86 5601 full SHA-256 digests passed 41ccef352729054c0920de47aae971b29d32132c7b1e5b2336d55d639ad1c720
+PASS coded compact/full/light/resident byte equality; flat absent; pin/descriptor/data tamper; no approval; conflicting digest after restart
+PASS R2 mixed view receipts and openings; independent compact gate; tampered gate/index/context/data; failed prepare/cache invalidation; replay after kill; cached/fresh/reverified byte equality
+PASS baseline aspen compact without flat manifest; durable replay/approval rejection; compact authentication
+PASS baseline haystack compact without flat manifest; durable replay/approval rejection; compact authentication
+PASS baseline prawns compact without flat manifest; durable replay/approval rejection; compact authentication
+PASS baseline prawns-indexed compact without flat manifest; durable replay/approval rejection; compact authentication
+PASS 230 independent native LMS verifications and altered-message rejections
+VALIDATION_EXIT=0

@@ -1,0 +1,25 @@
+Trusted manifest pin: 41b249e88b1a8966d9cdb2cd9f97a8c8d91b2d617aac4d1016b355c00073fcb4
+kernel_ms=86072.175 total_ms=86160.684
+	Command being timed: "/mnt/data/matchwork/schbs-v0.4/target/release/baseline-disk dealer prawns-indexed /tmp/matchedruns/n16/prawns-indexed/setup 16 12 4 5"
+	User time (seconds): 85.98
+	System time (seconds): 0.04
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:26.16
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 6992
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1796
+	Voluntary context switches: 672
+	Involuntary context switches: 831
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 5032
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

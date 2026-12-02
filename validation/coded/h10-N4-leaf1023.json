@@ -1,0 +1,29 @@
+{
+  "sign": {
+    "wall_ms": 26.59506399959355,
+    "per_process_ms": [
+      21.596165000119072,
+      24.018215999603854,
+      23.649632000342535
+    ]
+  },
+  "combine_ms": 59.22613599977922,
+  "combine_direct_ms": 64.8174799998742,
+  "verify_ms": 5.763207000200055,
+  "committee": 4,
+  "threshold": 3,
+  "f": 1,
+  "leaf": 1023,
+  "workers": 4,
+  "ids": [
+    2,
+    3,
+    4
+  ],
+  "repository_bytes": 145215652,
+  "public_leaf_roots_bytes": 128,
+  "public_leaf_data_bytes": 141588,
+  "manifest_bytes": 98412,
+  "opening_payloads_bytes": 51480,
+  "signature_bytes": 2508
+}

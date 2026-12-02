@@ -1,0 +1,14 @@
+SETUP r2 {'setup_ms': 478.142858, 'setup_workers': 4, 'dealer_rss_kib': 10764, 'public_bytes': 11488616, 'public_allocated_bytes': 11550720, 'private_bytes_initial': 332000, 'private_allocated_initial': 655360}
+TRIAL r2 None 0 102.08
+TRIAL r2 80 1 341.1
+TRIAL r2 20 2 254.79
+TRIAL r2 200 3 589.89
+TRIAL r2 200 4 582.57
+TRIAL r2 20 5 183.23
+TRIAL r2 None 6 83.38
+TRIAL r2 80 7 303.5
+TRIAL r2 200 8 565.4
+TRIAL r2 80 9 325.56
+TRIAL r2 None 10 86.05
+TRIAL r2 20 31 201.11
+PASS r2 12

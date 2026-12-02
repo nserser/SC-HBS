@@ -1,0 +1,6 @@
+r2 fresh 11 median=9.909 ms range=9.347..11.502
+r2 resident 11 median=3.420 ms range=3.200..6.932
+r2 resident-reverify 11 median=5.067 ms range=4.631..5.295
+coded fresh 11 median=47.853 ms range=40.596..56.869
+coded resident 11 median=40.604 ms range=35.904..52.426
+PASS 55 identical-signature and exact-context checks

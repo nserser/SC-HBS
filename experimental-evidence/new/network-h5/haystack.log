@@ -1,0 +1,14 @@
+SETUP haystack-designated {'setup_ms': 530.208369, 'setup_workers': 1, 'dealer_rss_kib': 5948, 'public_bytes': 1135866, 'public_allocated_bytes': 1191936, 'private_bytes_initial': 659360, 'private_allocated_initial': 1146880}
+TRIAL haystack-designated None 0 69.91
+TRIAL haystack-designated 80 1 305.13
+TRIAL haystack-designated 20 2 226.29
+TRIAL haystack-designated 200 3 534.32
+TRIAL haystack-designated 200 4 537.42
+TRIAL haystack-designated 20 5 221.35
+TRIAL haystack-designated None 6 67.45
+TRIAL haystack-designated 80 7 310.16
+TRIAL haystack-designated 200 8 527.28
+TRIAL haystack-designated 80 9 292.84
+TRIAL haystack-designated None 10 87.72
+TRIAL haystack-designated 20 31 155.51
+PASS haystack-designated 12

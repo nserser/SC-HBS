@@ -1,0 +1,488 @@
+[
+  {
+    "scheme": "coded",
+    "backend": "fetched",
+    "trial": 0,
+    "wall_ms": 59.261381
+  },
+  {
+    "scheme": "coded",
+    "backend": "legacy",
+    "trial": 0,
+    "wall_ms": 127.06985
+  },
+  {
+    "scheme": "coded",
+    "backend": "prefix",
+    "trial": 0,
+    "wall_ms": 39.710356
+  },
+  {
+    "scheme": "r2",
+    "backend": "legacy",
+    "trial": 0,
+    "wall_ms": 16.97014
+  },
+  {
+    "scheme": "native",
+    "backend": "legacy",
+    "trial": 0,
+    "wall_ms": 313.688545
+  },
+  {
+    "scheme": "r2",
+    "backend": "fetched",
+    "trial": 0,
+    "wall_ms": 12.891735
+  },
+  {
+    "scheme": "native",
+    "backend": "fetched",
+    "trial": 0,
+    "wall_ms": 98.519955
+  },
+  {
+    "scheme": "native",
+    "backend": "prefix",
+    "trial": 0,
+    "wall_ms": 96.419636
+  },
+  {
+    "scheme": "r2",
+    "backend": "prefix",
+    "trial": 0,
+    "wall_ms": 10.899298
+  },
+  {
+    "scheme": "coded",
+    "backend": "prefix",
+    "trial": 1,
+    "wall_ms": 40.696516
+  },
+  {
+    "scheme": "native",
+    "backend": "legacy",
+    "trial": 1,
+    "wall_ms": 298.171949
+  },
+  {
+    "scheme": "native",
+    "backend": "prefix",
+    "trial": 1,
+    "wall_ms": 102.28672
+  },
+  {
+    "scheme": "coded",
+    "backend": "legacy",
+    "trial": 1,
+    "wall_ms": 139.051031
+  },
+  {
+    "scheme": "native",
+    "backend": "fetched",
+    "trial": 1,
+    "wall_ms": 105.319998
+  },
+  {
+    "scheme": "r2",
+    "backend": "prefix",
+    "trial": 1,
+    "wall_ms": 10.180383
+  },
+  {
+    "scheme": "coded",
+    "backend": "fetched",
+    "trial": 1,
+    "wall_ms": 56.818755
+  },
+  {
+    "scheme": "r2",
+    "backend": "fetched",
+    "trial": 1,
+    "wall_ms": 11.253993
+  },
+  {
+    "scheme": "r2",
+    "backend": "legacy",
+    "trial": 1,
+    "wall_ms": 16.284185
+  },
+  {
+    "scheme": "r2",
+    "backend": "prefix",
+    "trial": 2,
+    "wall_ms": 10.737314
+  },
+  {
+    "scheme": "coded",
+    "backend": "prefix",
+    "trial": 2,
+    "wall_ms": 46.305499
+  },
+  {
+    "scheme": "native",
+    "backend": "fetched",
+    "trial": 2,
+    "wall_ms": 102.833896
+  },
+  {
+    "scheme": "coded",
+    "backend": "fetched",
+    "trial": 2,
+    "wall_ms": 57.603268
+  },
+  {
+    "scheme": "coded",
+    "backend": "legacy",
+    "trial": 2,
+    "wall_ms": 161.576824
+  },
+  {
+    "scheme": "r2",
+    "backend": "fetched",
+    "trial": 2,
+    "wall_ms": 11.321996
+  },
+  {
+    "scheme": "native",
+    "backend": "legacy",
+    "trial": 2,
+    "wall_ms": 286.27793
+  },
+  {
+    "scheme": "native",
+    "backend": "prefix",
+    "trial": 2,
+    "wall_ms": 110.317299
+  },
+  {
+    "scheme": "r2",
+    "backend": "legacy",
+    "trial": 2,
+    "wall_ms": 24.757962
+  },
+  {
+    "scheme": "coded",
+    "backend": "prefix",
+    "trial": 3,
+    "wall_ms": 46.365259
+  },
+  {
+    "scheme": "coded",
+    "backend": "legacy",
+    "trial": 3,
+    "wall_ms": 138.894645
+  },
+  {
+    "scheme": "r2",
+    "backend": "fetched",
+    "trial": 3,
+    "wall_ms": 12.341675
+  },
+  {
+    "scheme": "r2",
+    "backend": "legacy",
+    "trial": 3,
+    "wall_ms": 16.24808
+  },
+  {
+    "scheme": "coded",
+    "backend": "fetched",
+    "trial": 3,
+    "wall_ms": 65.62923
+  },
+  {
+    "scheme": "r2",
+    "backend": "prefix",
+    "trial": 3,
+    "wall_ms": 10.04567
+  },
+  {
+    "scheme": "native",
+    "backend": "prefix",
+    "trial": 3,
+    "wall_ms": 96.218252
+  },
+  {
+    "scheme": "native",
+    "backend": "legacy",
+    "trial": 3,
+    "wall_ms": 290.710198
+  },
+  {
+    "scheme": "native",
+    "backend": "fetched",
+    "trial": 3,
+    "wall_ms": 96.232173
+  },
+  {
+    "scheme": "coded",
+    "backend": "legacy",
+    "trial": 4,
+    "wall_ms": 147.109102
+  },
+  {
+    "scheme": "native",
+    "backend": "legacy",
+    "trial": 4,
+    "wall_ms": 302.898051
+  },
+  {
+    "scheme": "r2",
+    "backend": "fetched",
+    "trial": 4,
+    "wall_ms": 11.921491
+  },
+  {
+    "scheme": "r2",
+    "backend": "prefix",
+    "trial": 4,
+    "wall_ms": 11.82859
+  },
+  {
+    "scheme": "r2",
+    "backend": "legacy",
+    "trial": 4,
+    "wall_ms": 16.475153
+  },
+  {
+    "scheme": "native",
+    "backend": "fetched",
+    "trial": 4,
+    "wall_ms": 95.965197
+  },
+  {
+    "scheme": "coded",
+    "backend": "prefix",
+    "trial": 4,
+    "wall_ms": 40.617525
+  },
+  {
+    "scheme": "coded",
+    "backend": "fetched",
+    "trial": 4,
+    "wall_ms": 54.182164
+  },
+  {
+    "scheme": "native",
+    "backend": "prefix",
+    "trial": 4,
+    "wall_ms": 101.845566
+  },
+  {
+    "scheme": "coded",
+    "backend": "prefix",
+    "trial": 5,
+    "wall_ms": 40.320526
+  },
+  {
+    "scheme": "native",
+    "backend": "prefix",
+    "trial": 5,
+    "wall_ms": 97.414319
+  },
+  {
+    "scheme": "native",
+    "backend": "fetched",
+    "trial": 5,
+    "wall_ms": 95.487637
+  },
+  {
+    "scheme": "native",
+    "backend": "legacy",
+    "trial": 5,
+    "wall_ms": 307.795974
+  },
+  {
+    "scheme": "r2",
+    "backend": "fetched",
+    "trial": 5,
+    "wall_ms": 13.641396
+  },
+  {
+    "scheme": "r2",
+    "backend": "prefix",
+    "trial": 5,
+    "wall_ms": 10.136257
+  },
+  {
+    "scheme": "coded",
+    "backend": "legacy",
+    "trial": 5,
+    "wall_ms": 141.556827
+  },
+  {
+    "scheme": "coded",
+    "backend": "fetched",
+    "trial": 5,
+    "wall_ms": 53.056561
+  },
+  {
+    "scheme": "r2",
+    "backend": "legacy",
+    "trial": 5,
+    "wall_ms": 17.462762
+  },
+  {
+    "scheme": "r2",
+    "backend": "fetched",
+    "trial": 6,
+    "wall_ms": 11.542147
+  },
+  {
+    "scheme": "coded",
+    "backend": "fetched",
+    "trial": 6,
+    "wall_ms": 50.400037
+  },
+  {
+    "scheme": "r2",
+    "backend": "legacy",
+    "trial": 6,
+    "wall_ms": 16.751864
+  },
+  {
+    "scheme": "native",
+    "backend": "fetched",
+    "trial": 6,
+    "wall_ms": 97.94088
+  },
+  {
+    "scheme": "native",
+    "backend": "legacy",
+    "trial": 6,
+    "wall_ms": 299.958746
+  },
+  {
+    "scheme": "coded",
+    "backend": "legacy",
+    "trial": 6,
+    "wall_ms": 128.288034
+  },
+  {
+    "scheme": "r2",
+    "backend": "prefix",
+    "trial": 6,
+    "wall_ms": 14.109232
+  },
+  {
+    "scheme": "native",
+    "backend": "prefix",
+    "trial": 6,
+    "wall_ms": 94.525014
+  },
+  {
+    "scheme": "coded",
+    "backend": "prefix",
+    "trial": 6,
+    "wall_ms": 46.818953
+  },
+  {
+    "scheme": "coded",
+    "backend": "prefix",
+    "trial": 7,
+    "wall_ms": 38.535943
+  },
+  {
+    "scheme": "r2",
+    "backend": "legacy",
+    "trial": 7,
+    "wall_ms": 17.258204
+  },
+  {
+    "scheme": "r2",
+    "backend": "fetched",
+    "trial": 7,
+    "wall_ms": 10.992019
+  },
+  {
+    "scheme": "coded",
+    "backend": "fetched",
+    "trial": 7,
+    "wall_ms": 61.526988
+  },
+  {
+    "scheme": "native",
+    "backend": "legacy",
+    "trial": 7,
+    "wall_ms": 282.437886
+  },
+  {
+    "scheme": "coded",
+    "backend": "legacy",
+    "trial": 7,
+    "wall_ms": 130.262224
+  },
+  {
+    "scheme": "r2",
+    "backend": "prefix",
+    "trial": 7,
+    "wall_ms": 13.919686
+  },
+  {
+    "scheme": "native",
+    "backend": "prefix",
+    "trial": 7,
+    "wall_ms": 95.659015
+  },
+  {
+    "scheme": "native",
+    "backend": "fetched",
+    "trial": 7,
+    "wall_ms": 95.406304
+  },
+  {
+    "scheme": "coded",
+    "backend": "prefix",
+    "trial": 8,
+    "wall_ms": 38.777628
+  },
+  {
+    "scheme": "r2",
+    "backend": "fetched",
+    "trial": 8,
+    "wall_ms": 10.881401
+  },
+  {
+    "scheme": "native",
+    "backend": "prefix",
+    "trial": 8,
+    "wall_ms": 94.601379
+  },
+  {
+    "scheme": "coded",
+    "backend": "legacy",
+    "trial": 8,
+    "wall_ms": 150.671283
+  },
+  {
+    "scheme": "r2",
+    "backend": "prefix",
+    "trial": 8,
+    "wall_ms": 10.182696
+  },
+  {
+    "scheme": "native",
+    "backend": "fetched",
+    "trial": 8,
+    "wall_ms": 94.534298
+  },
+  {
+    "scheme": "native",
+    "backend": "legacy",
+    "trial": 8,
+    "wall_ms": 291.780685
+  },
+  {
+    "scheme": "coded",
+    "backend": "fetched",
+    "trial": 8,
+    "wall_ms": 52.964416
+  },
+  {
+    "scheme": "r2",
+    "backend": "legacy",
+    "trial": 8,
+    "wall_ms": 16.780493
+  }
+]

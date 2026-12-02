@@ -1,0 +1,2 @@
+scheme,n,t,f,height,leaf,quorum,setup_ms,phase1_ms,prepare_ms,phase2_ms,combine_ms,verify_ms,public_bytes,private_crypto_bytes,response_bytes,signature_bytes
+native,8,6,2,5,0,0,10.621071,0.709480,0.000000,0.000000,0.000000,0.138419,56,32,0,2348

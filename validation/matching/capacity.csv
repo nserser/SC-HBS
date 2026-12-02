@@ -1,0 +1,9 @@
+experiment,scheme,N,height,requested,completed,public_bytes,private_bytes_initial,last_leaf
+fixed4h10,haystack,4,10,32,32,35618949,65808,124
+fixed4h5,aspen,4,5,32,32,74885,4182160,31
+fixed4h5,coded,4,5,32,32,4538148,33072,31
+fixed4h5,haystack,4,5,32,8,1108101,65808,28
+fixed4h5,prawns,4,5,32,32,1035397,109712,31
+fixed4h5,r2,4,5,32,32,2141356,33072,31
+fixed8h10,haystack,8,10,32,32,35717253,131616,868
+fixed8h5,haystack,8,5,32,2,1111173,131616,28

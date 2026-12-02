@@ -1,0 +1,6 @@
+PASS coded compact/full/light/resident byte equality; flat absent; pin/descriptor/data tamper; no approval; conflicting digest after restart
+PASS R2 mixed view receipts and openings; independent compact gate; tampered gate/index/context/data; failed prepare/cache invalidation; replay after kill; cached/fresh/reverified byte equality
+PASS baseline aspen compact without flat manifest; durable replay/approval rejection; compact authentication
+PASS baseline haystack compact without flat manifest; durable replay/approval rejection; compact authentication
+PASS baseline prawns compact without flat manifest; durable replay/approval rejection; compact authentication
+PASS baseline prawns-indexed compact without flat manifest; durable replay/approval rejection; compact authentication

@@ -1,0 +1,17 @@
+START haystack-designated 40 10
+SETUP haystack-designated 23909.462586
+PASS independent public transcript haystack-designated 1023 2508
+PASS haystack-designated 19
+START aspen-stream 40 10
+SETUP aspen-stream 9236.767623
+PASS independent public transcript aspen-stream 1023 2508
+PASS aspen-stream 19
+START coded 40 10
+SETUP coded 788011.168478
+Independent Python: authenticated 30 coded openings, reconstructed 67 cut values (direct=fused), byte-exact 2508-byte native signature
+PASS coded 19
+START r2 40 10
+SETUP r2 46032.554602
+Independent Python: authenticated 30 receipts, 30 multiproofs, reconstructed R and 67 cut values, byte-exact 2508-byte native signature
+PASS r2 19
+reference exit=0

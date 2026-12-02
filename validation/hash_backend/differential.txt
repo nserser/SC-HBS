@@ -1,0 +1,4 @@
+legacy normal 5601 full SHA-256 digests passed 41ccef352729054c0920de47aae971b29d32132c7b1e5b2336d55d639ad1c720
+fetched normal 5601 full SHA-256 digests passed 41ccef352729054c0920de47aae971b29d32132c7b1e5b2336d55d639ad1c720
+prefix normal 5601 full SHA-256 digests passed 41ccef352729054c0920de47aae971b29d32132c7b1e5b2336d55d639ad1c720
+prefix generic-x86 5601 full SHA-256 digests passed 41ccef352729054c0920de47aae971b29d32132c7b1e5b2336d55d639ad1c720

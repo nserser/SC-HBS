@@ -1,0 +1,24 @@
+Trusted manifest pin: eb22ac5548fda431f719a6f5968cacff1ea41b5b8c4ae0c7a2a109d1f914d7a2
+	Command being timed: "/mnt/data/hashwork/schbs-v0.5/target/release/schbs-r2 dealer /tmp/hash-ablation-n40-legacy/r2/setup 40 30 30 10 5 4 4 4"
+	User time (seconds): 6.61
+	System time (seconds): 0.12
+	Percent of CPU this job got: 353%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.90
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 10600
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 8103
+	Voluntary context switches: 1585
+	Involuntary context switches: 216
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 24296
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,49 @@
+OpenSSL OpenSSL 3.5.5 27 Jan 2026; 500000 digests/trial; 5 trials, rotated order
+coded-mask,1,legacy,299.57
+coded-mask,1,fetched,101.55
+coded-mask,1,prefix-copy,61.00
+coded-mask,2,fetched,103.50
+coded-mask,2,prefix-copy,59.23
+coded-mask,2,legacy,287.31
+coded-mask,3,prefix-copy,62.14
+coded-mask,3,legacy,285.14
+coded-mask,3,fetched,108.02
+coded-mask,4,legacy,270.51
+coded-mask,4,fetched,96.87
+coded-mask,4,prefix-copy,57.83
+coded-mask,5,fetched,97.53
+coded-mask,5,prefix-copy,57.62
+coded-mask,5,legacy,279.82
+# check coded-mask 2000x3 full-digest comparisons passed; checksum 86
+coded-data-w4,1,legacy,347.53
+coded-data-w4,1,fetched,180.15
+coded-data-w4,1,prefix-copy,135.67
+coded-data-w4,2,fetched,179.63
+coded-data-w4,2,prefix-copy,139.13
+coded-data-w4,2,legacy,354.69
+coded-data-w4,3,prefix-copy,136.32
+coded-data-w4,3,legacy,349.81
+coded-data-w4,3,fetched,175.60
+coded-data-w4,4,legacy,366.62
+coded-data-w4,4,fetched,180.34
+coded-data-w4,4,prefix-copy,137.22
+coded-data-w4,5,fetched,176.55
+coded-data-w4,5,prefix-copy,158.63
+coded-data-w4,5,legacy,361.33
+# check coded-data-w4 2000x3 full-digest comparisons passed; checksum bc
+r2-receipt-step,1,legacy,273.20
+r2-receipt-step,1,fetched,97.57
+r2-receipt-step,1,prefix-copy,59.13
+r2-receipt-step,2,fetched,106.97
+r2-receipt-step,2,prefix-copy,59.02
+r2-receipt-step,2,legacy,272.72
+r2-receipt-step,3,prefix-copy,58.81
+r2-receipt-step,3,legacy,272.84
+r2-receipt-step,3,fetched,100.23
+r2-receipt-step,4,legacy,290.87
+r2-receipt-step,4,fetched,99.54
+r2-receipt-step,4,prefix-copy,59.26
+r2-receipt-step,5,fetched,97.85
+r2-receipt-step,5,prefix-copy,58.80
+r2-receipt-step,5,legacy,277.08
+# check r2-receipt-step 2000x3 full-digest comparisons passed; checksum 69

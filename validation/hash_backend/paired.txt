@@ -1,0 +1,10 @@
+coded legacy 9 median=139.051 ms range=127.070..161.577
+coded fetched 9 median=56.819 ms range=50.400..65.629
+coded prefix 9 median=40.618 ms range=38.536..46.819
+r2 legacy 9 median=16.780 ms range=16.248..24.758
+r2 fetched 9 median=11.542 ms range=10.881..13.641
+r2 prefix 9 median=10.737 ms range=10.046..14.109
+native legacy 9 median=298.172 ms range=282.438..313.689
+native fetched 9 median=96.232 ms range=94.534..105.320
+native prefix 9 median=96.420 ms range=94.525..110.317
+PASS: all 81 fixed-artifact checks, identical bytes

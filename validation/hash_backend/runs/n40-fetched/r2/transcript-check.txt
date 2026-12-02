@@ -1,0 +1,1 @@
+Independent Python: authenticated 30 receipts, 30 multiproofs, reconstructed R and 67 cut values, byte-exact 2348-byte native signature

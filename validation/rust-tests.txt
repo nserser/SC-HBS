@@ -1,0 +1,44 @@
+   Compiling schbs-core v0.1.0 (/mnt/data/schbs-foundation-v0.1/crates/schbs-core)
+   Compiling schbs-cli v0.1.0 (/mnt/data/schbs-foundation-v0.1/crates/schbs-cli)
+    Finished `release` profile [optimized] target(s) in 14.55s
+     Running unittests src/main.rs (target/release/build/schbs-cli/ec16f3993629fa4d/out/schbs_cli-ec16f3993629fa4d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/release/build/schbs-core/6bd883e68732d6c6/out/schbs_core-6bd883e68732d6c6)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/foundation.rs (target/release/build/schbs-core/e90cd37ec317c65f/out/foundation-e90cd37ec317c65f)
+
+running 17 tests
+test digits_and_checksum ... ok
+test domain_shape ... ok
+test domain_all_families ... ok
+test field_boundaries ... ok
+test bch_structure ... ok
+test embeddings ... ok
+test free_xor_identity_all_code_positions ... ok
+test interpolation_and_systematic ... ok
+test inverse9_all ... ok
+test native_lengths_and_rejection ... ok
+test os_random_smoke ... ok
+test scalar_sharing_30_of_40 ... ok
+test sha_known ... ok
+test thresholds_and_state ... ok
+test dealer_rng_native_cells ... ok
+test gf256_differential ... ok
+test fused_equals_direct ... ok
+
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+   Doc-tests schbs_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

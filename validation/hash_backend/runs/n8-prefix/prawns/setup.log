@@ -1,0 +1,25 @@
+Trusted manifest pin: 1c3b36474e3d2f68c514b3d53370c2ff4d0edea2b4187edfd6d7db029dbae9df
+kernel_ms=470.597 total_ms=524.124
+	Command being timed: "/mnt/data/hashwork/schbs-v0.5/target/release/baseline-disk dealer prawns /tmp/hash-ablation-n8-prefix/prawns/setup 8 6 2 5"
+	User time (seconds): 0.47
+	System time (seconds): 0.01
+	Percent of CPU this job got: 92%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.52
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 5860
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1643
+	Voluntary context switches: 407
+	Involuntary context switches: 8
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 3248
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

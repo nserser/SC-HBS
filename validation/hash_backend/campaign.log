@@ -1,0 +1,126 @@
+MODE legacy
+START aspen 8 5
+SETUP aspen 107.392548
+PASS independent public transcript aspen 4 2348
+PASS aspen 5
+START haystack 8 5
+SETUP haystack 206.371624
+PASS independent public transcript haystack 4 2348
+PASS haystack 5
+START coded 8 5
+SETUP coded 3861.126378
+Independent Python: authenticated 6 coded openings, reconstructed 67 cut values (direct=fused), byte-exact 2348-byte native signature
+PASS coded 5
+START prawns 8 5
+SETUP prawns 1303.411741
+PASS independent public transcript prawns 4 2348
+PASS prawns 5
+START prawns-indexed 8 5
+SETUP prawns-indexed 1329.273638
+PASS independent public transcript prawns-indexed 4 2348
+PASS prawns-indexed 5
+START r2 8 5
+SETUP r2 322.59598
+Independent Python: authenticated 6 receipts, 6 multiproofs, reconstructed R and 67 cut values, byte-exact 2348-byte native signature
+PASS r2 5
+MODE fetched
+START aspen 8 5
+SETUP aspen 228.182497
+PASS independent public transcript aspen 4 2348
+PASS aspen 5
+START haystack 8 5
+SETUP haystack 115.417931
+PASS independent public transcript haystack 4 2348
+PASS haystack 5
+START coded 8 5
+SETUP coded 1084.364743
+Independent Python: authenticated 6 coded openings, reconstructed 67 cut values (direct=fused), byte-exact 2348-byte native signature
+PASS coded 5
+START prawns 8 5
+SETUP prawns 589.543697
+PASS independent public transcript prawns 4 2348
+PASS prawns 5
+START prawns-indexed 8 5
+SETUP prawns-indexed 536.911177
+PASS independent public transcript prawns-indexed 4 2348
+PASS prawns-indexed 5
+START r2 8 5
+SETUP r2 136.793287
+Independent Python: authenticated 6 receipts, 6 multiproofs, reconstructed R and 67 cut values, byte-exact 2348-byte native signature
+PASS r2 5
+MODE prefix
+START aspen 8 5
+SETUP aspen 113.076432
+PASS independent public transcript aspen 4 2348
+PASS aspen 5
+START haystack 8 5
+SETUP haystack 118.659035
+PASS independent public transcript haystack 4 2348
+PASS haystack 5
+START coded 8 5
+SETUP coded 733.515373
+Independent Python: authenticated 6 coded openings, reconstructed 67 cut values (direct=fused), byte-exact 2348-byte native signature
+PASS coded 5
+START prawns 8 5
+SETUP prawns 528.83453
+PASS independent public transcript prawns 4 2348
+PASS prawns 5
+START prawns-indexed 8 5
+SETUP prawns-indexed 558.539208
+PASS independent public transcript prawns-indexed 4 2348
+PASS prawns-indexed 5
+START r2 8 5
+SETUP r2 107.044825
+Independent Python: authenticated 6 receipts, 6 multiproofs, reconstructed R and 67 cut values, byte-exact 2348-byte native signature
+PASS r2 5
+MODE N40 legacy
+START aspen-stream 40 5
+SETUP aspen-stream 661.17214
+PASS independent public transcript aspen-stream 4 2348
+PASS aspen-stream 5
+START haystack-designated 40 5
+SETUP haystack-designated 942.303053
+PASS independent public transcript haystack-designated 4 2348
+PASS haystack-designated 5
+START coded 40 5
+SETUP coded 19912.363784
+Independent Python: authenticated 30 coded openings, reconstructed 67 cut values (direct=fused), byte-exact 2348-byte native signature
+PASS coded 5
+START r2 40 5
+SETUP r2 1910.498265
+Independent Python: authenticated 30 receipts, 30 multiproofs, reconstructed R and 67 cut values, byte-exact 2348-byte native signature
+PASS r2 5
+MODE N40 fetched
+START aspen-stream 40 5
+SETUP aspen-stream 474.148487
+PASS independent public transcript aspen-stream 4 2348
+PASS aspen-stream 5
+START haystack-designated 40 5
+SETUP haystack-designated 489.968859
+PASS independent public transcript haystack-designated 4 2348
+PASS haystack-designated 5
+START coded 40 5
+SETUP coded 5329.705952
+Independent Python: authenticated 30 coded openings, reconstructed 67 cut values (direct=fused), byte-exact 2348-byte native signature
+PASS coded 5
+START r2 40 5
+SETUP r2 572.929187
+Independent Python: authenticated 30 receipts, 30 multiproofs, reconstructed R and 67 cut values, byte-exact 2348-byte native signature
+PASS r2 5
+MODE N40 prefix
+START aspen-stream 40 5
+SETUP aspen-stream 533.717215
+PASS independent public transcript aspen-stream 4 2348
+PASS aspen-stream 5
+START haystack-designated 40 5
+SETUP haystack-designated 490.157456
+PASS independent public transcript haystack-designated 4 2348
+PASS haystack-designated 5
+START coded 40 5
+SETUP coded 3705.60551
+Independent Python: authenticated 30 coded openings, reconstructed 67 cut values (direct=fused), byte-exact 2348-byte native signature
+PASS coded 5
+START r2 40 5
+SETUP r2 470.570019
+Independent Python: authenticated 30 receipts, 30 multiproofs, reconstructed R and 67 cut values, byte-exact 2348-byte native signature
+PASS r2 5

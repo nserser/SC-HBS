@@ -1,0 +1,8 @@
+[package]
+name = "schbs-baselines"
+version = "0.4.0"
+edition = "2024"
+[dependencies]
+schbs-core = { path = "../schbs-core" }
+schbs-coded = { path = "../schbs-coded" }
+schbs-r2 = { path = "../schbs-r2" }

@@ -1,0 +1,4 @@
+scheme,n,t,f,height,leaf,quorum,setup_ms,phase1_ms,prepare_ms,phase2_ms,combine_ms,verify_ms,public_bytes,private_crypto_bytes,response_bytes,signature_bytes
+haystack,8,6,2,5,0,63,149.268628,5.031299,0.001462,3.517145,0.160723,0.126961,1110328,256,15168,2348
+haystack,8,6,2,5,1,95,149.268628,4.916446,0.000971,3.459318,0.114373,0.149115,1110328,256,15168,2348
+haystack,8,6,2,5,2,159,149.268628,4.983306,0.000962,3.337774,0.132310,0.127833,1110328,256,15168,2348

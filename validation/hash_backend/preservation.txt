@@ -1,0 +1,8 @@
+Base archive SHA-256: e983e5333a45a301c0b34d3ee6a26f50f2da1cb8d4f3aac7f37a63a7d0c2889d
+Original files 2757; retained 2757; byte-identical 2752.
+Modified original files:
+README.md
+crates/schbs-coded/src/lib.rs
+crates/schbs-coded/src/repository.rs
+crates/schbs-core/src/domains.rs
+crates/schbs-core/src/hash.rs

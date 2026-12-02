@@ -1,0 +1,25 @@
+Trusted manifest pin: fc5f1d9ed709b51c953a3f8b3e1b05ff5f01d1b4e78aa08179bedbec346ebfa5
+kernel_ms=9480.630 total_ms=9568.987
+	Command being timed: "/mnt/data/hashwork/schbs-v0.5/target/release/baseline-disk dealer aspen-stream /tmp/hash-ablation-ref-prefix/aspen-stream/setup 40 30 10 10"
+	User time (seconds): 24.62
+	System time (seconds): 2.70
+	Percent of CPU this job got: 285%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.57
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 15012
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 523122
+	Voluntary context switches: 6203
+	Involuntary context switches: 1656
+	Swaps: 0
+	File system inputs: 1072
+	File system outputs: 2585184
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

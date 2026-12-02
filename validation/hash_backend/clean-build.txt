@@ -1,0 +1,13 @@
+   Compiling schbs-core v0.1.0 (/tmp/schbs-hash-clean/schbs-v0.6/crates/schbs-core)
+   Compiling schbs-coded v0.3.0 (/tmp/schbs-hash-clean/schbs-v0.6/crates/schbs-coded)
+   Compiling schbs-r2 v0.2.0 (/tmp/schbs-hash-clean/schbs-v0.6/crates/schbs-r2)
+   Compiling schbs-cli v0.1.0 (/tmp/schbs-hash-clean/schbs-v0.6/crates/schbs-cli)
+   Compiling schbs-baselines v0.4.0 (/tmp/schbs-hash-clean/schbs-v0.6/crates/schbs-baselines)
+    Finished `release` profile [optimized] target(s) in 9.43s
+   Compiling schbs-core v0.1.0 (/tmp/schbs-hash-clean/schbs-v0.6/crates/schbs-core)
+    Finished `release` profile [optimized] target(s) in 2.34s
+legacy normal 5601 full SHA-256 digests passed 41ccef352729054c0920de47aae971b29d32132c7b1e5b2336d55d639ad1c720
+fetched normal 5601 full SHA-256 digests passed 41ccef352729054c0920de47aae971b29d32132c7b1e5b2336d55d639ad1c720
+prefix normal 5601 full SHA-256 digests passed 41ccef352729054c0920de47aae971b29d32132c7b1e5b2336d55d639ad1c720
+prefix generic-x86 5601 full SHA-256 digests passed 41ccef352729054c0920de47aae971b29d32132c7b1e5b2336d55d639ad1c720
+CLEAN_BUILD_PASS

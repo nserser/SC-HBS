@@ -1,0 +1,14 @@
+   Compiling schbs-core v0.1.0 (/tmp/role-clean07/schbs-v0.7/crates/schbs-core)
+   Compiling schbs-coded v0.3.0 (/tmp/role-clean07/schbs-v0.7/crates/schbs-coded)
+   Compiling schbs-r2 v0.2.0 (/tmp/role-clean07/schbs-v0.7/crates/schbs-r2)
+   Compiling schbs-cli v0.1.0 (/tmp/role-clean07/schbs-v0.7/crates/schbs-cli)
+   Compiling schbs-baselines v0.4.0 (/tmp/role-clean07/schbs-v0.7/crates/schbs-baselines)
+    Finished `release` profile [optimized] target(s) in 17.73s
+PASS coded compact/full/light/resident byte equality; flat absent; pin/descriptor/data tamper; no approval; conflicting digest after restart
+PASS R2 mixed view receipts and openings; independent compact gate; tampered gate/index/context/data; failed prepare/cache invalidation; replay after kill; cached/fresh/reverified byte equality
+PASS baseline aspen compact without flat manifest; durable replay/approval rejection; compact authentication
+PASS baseline haystack compact without flat manifest; durable replay/approval rejection; compact authentication
+PASS baseline prawns compact without flat manifest; durable replay/approval rejection; compact authentication
+PASS baseline prawns-indexed compact without flat manifest; durable replay/approval rejection; compact authentication
+PASS 230 independent native LMS verifications and altered-message rejections
+CLEAN_EXIT=0

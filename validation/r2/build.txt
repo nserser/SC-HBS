@@ -1,0 +1,2 @@
+   Compiling schbs-cli v0.1.0 (/mnt/data/r2work/schbs-foundation-v0.1/crates/schbs-cli)
+    Finished `release` profile [optimized] target(s) in 4.29s

@@ -1,0 +1,24 @@
+Trusted manifest pin: 8516f54cabfc5b4e849f842d4e05587a6c71d9ff5a968aace445af43f03cf60d
+	Command being timed: "/mnt/data/matchwork/schbs-v0.4/target/release/schbs-r2 dealer /tmp/matchedruns/ref-all/r2/setup 40 30 30 10 10 4 4 4"
+	User time (seconds): 177.72
+	System time (seconds): 1.67
+	Percent of CPU this job got: 389%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:46.03
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 10696
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 153621
+	Voluntary context switches: 9391
+	Involuntary context switches: 5700
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 723136
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

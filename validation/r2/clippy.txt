@@ -1,0 +1,2 @@
+    Checking schbs-r2 v0.2.0 (/mnt/data/r2work/schbs-foundation-v0.1/crates/schbs-r2)
+    Finished `release` profile [optimized] target(s) in 0.39s

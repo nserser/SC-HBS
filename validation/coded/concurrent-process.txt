@@ -1,0 +1,4 @@
+Fresh disposable leaf 6, same trustee 11, two concurrent distinct messages.
+returncode=1 stderr=Rejected: state identity or conflicting digest
+returncode=0 stderr=
+PASS: exactly one authorized output; no conflicting release.

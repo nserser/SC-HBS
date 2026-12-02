@@ -1,0 +1,5 @@
+# Archived paper evidence
+
+The data in this directory are the original evidence used in manuscript v0.70, retained without changing timing values or campaign identities. `inherited/` includes the v0.7 full-capacity reference and older extended measurements; `new/` includes the v0.8 fixed-quorum and resident-link measurements. The original provenance and instructions are preserved in [README.original.md](README.original.md). Use the [root README](../README.md) and [experiment guide](../docs/EXPERIMENTS.md) for the single current v0.8 implementation, runnable scripts and table regeneration. No separate v0.7 executable source is provided.
+
+From the artifact root, `python3 reproduce/regenerate.py --out reproduced/archived` recreates all 11 archived experimental table bodies and three analytical outputs without overwriting existing evidence. `python3 experimental-evidence/verify_new.py .` rechecks the 242 archived native LMS signatures. The original fingerprint file refers to the source and binaries of the original experiments, not newly generated binaries.

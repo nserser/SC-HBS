@@ -1,0 +1,7 @@
+Instruction presence only, not a full machine-code constant-time audit.
+   42fdb:	c4 e3 ed ce e4 00    	vgf2p8affineqb $0x0,%ymm4,%ymm2,%ymm4
+   42fe7:	c4 e3 ed ce d5 00    	vgf2p8affineqb $0x0,%ymm5,%ymm2,%ymm2
+   42a31:	c4 e2 55 00 ea       	vpshufb %ymm2,%ymm5,%ymm5
+   42a44:	c4 e2 55 00 ec       	vpshufb %ymm4,%ymm5,%ymm5
+   42a53:	c4 e2 55 00 d2       	vpshufb %ymm2,%ymm5,%ymm2
+   42a62:	c4 e2 6d 00 d4       	vpshufb %ymm4,%ymm2,%ymm2

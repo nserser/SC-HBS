@@ -1,0 +1,26 @@
+   Compiling schbs-baselines v0.4.0 (/mnt/data/baselinework/schbs-v0.3/crates/schbs-baselines)
+    Finished `release` profile [optimized] target(s) in 5.45s
+     Running unittests src/lib.rs (target/release/build/schbs-baselines/49364c274c7feb2d/out/schbs_baselines-49364c274c7feb2d)
+
+running 6 tests
+test tests::limits ... ok
+test tests::hmac_known_answer ... ok
+test tests::aspen_correctness ... ok
+test tests::haystack_shards_and_state ... ok
+test tests::prawns_pair_masks_and_state ... ok
+test tests::prawns_indexed_and_master_identity ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.34s
+
+     Running unittests src/main.rs (target/release/build/schbs-baselines/fba66f51c6ad0329/out/schbs_baselines-fba66f51c6ad0329)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests schbs_baselines
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

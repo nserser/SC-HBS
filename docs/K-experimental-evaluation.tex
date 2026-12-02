@@ -1,0 +1,38 @@
+\section{Supplementary Experimental Evaluation}\label{app:experiments}
+\subsection{Experimental Methodology}
+The experiments of Section~\ref{sec:experiments} use independent research implementations, trusted dealer provisioning and native SHA-256 LMS. The common prefix-backend reference campaign is v0.7; the fixed-demand and resident link experiments use v0.8, with optional GFNI/factored coded setup only. Campaign timings are compared within their own configurations. The virtualized AMD EPYC 9V74 host has a four-CPU-equivalent quota and 4 GiB memory limit. The supplied offline Rust toolchain was not independently authenticated. Four online workers are used; Haystack's dealer has one worker rather than four. Roles run under one OS identity. Baseline private records are read from disk on each call.
+
+\paragraph{Comparison boundaries.} Haystack implements the coalition allocation and two-phase PRF exchange (Algorithms 5--11 of~\cite{haystack}) using addressed HMAC-SHA256 with local encoding; designated mode serves one coalition. The ASPEN preview~\cite{aspen} is instantiated with LMS, zero randomizer and explicit polynomial shares over $\mathbb F_{2^{256}}$. PRAWNS-Hash~\cite{prawns} uses exclusion-subset HMAC keys, quorum-dependent evaluation and directed pair masks; the indexed reuse normalization is separate from the per-leaf representation. These are workload-matched reproductions, not authors' binaries or equal-security instantiations. No lattice, replenishment, FHE or generic MPC implementation is measured.
+
+\paragraph{Measurement boundaries.} Online wall time starts after message-file creation and ends after combination and native verification, including durable authorization transactions and I/O; startup, provisioning and independent checking are separate. Each identity executes serially without reset or cloning. File sizes sum logical lengths including initial state, with one public copy; they are not RAM. Traffic counts delivered application requests and responses including certificate copies, excluding final client delivery and network headers. Public repository reads are local. Component medians need not sum to the total median.
+
+\subsection{Supplementary Performance Results}
+\paragraph{Reference variability.} At height 10 each profile uses one complete setup and five signing trials per mode (Table~\ref{tab:exp-ranges}); ranges are observed minima and maxima, not confidence intervals. Resident flat combination medians are 43.06 ms for coded and 3.84 ms for R2; R2's second phase takes 46.33 ms, including independent trustee gate checks. These component medians illustrate the division of work.
+\begin{table}[!htb]
+\caption{H10 online wall time, median [min, max] in ms, five trials/mode. Resident startup excluded; both resident layouts retain durable state and verification.}\label{tab:exp-ranges}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrr@{}}\toprule Profile&Fresh&Resident flat&Resident compact\\\midrule
+\input{tables/range}
+\end{tabular}
+\end{table}
+
+\paragraph{Equal signing demand.} The v0.8 fresh-role experiment fixes the first six trustees at $N=8,t=6,f=2$ and requests 32 signatures. The H5 Haystack shard exhausts after two requests; H10 allocates across all 28 coalitions with minimum nominal capacity 36. Table~\ref{tab:exp-capacity} counts complete provisioned resources and one setup per row. Latency medians include completed requests only, so the H5 Haystack row is not a 32-request completion measure. ASPEN and both PRAWNS representations are faster in this workload; the proposed profiles trade larger public files for smaller private files. Matching fixed-quorum demand does not match aggregate disjoint capacity or an optimal designated-coalition allocation.
+\begin{table}[!htbp]
+\caption{New v0.8 fixed-quorum demand experiment ($N=8,t=6$). The setup and storage columns include the entire provisioned capacity. Median local fresh-process signing time over completed requests.}\label{tab:exp-capacity}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+Profile&$h$&Completed&Setup s&Pub. MiB&Priv. KiB&Online ms\\\midrule
+\input{tables/capacity}
+\end{tabular}
+\end{table}
+
+\paragraph{Transport variability.} The H5 resident experiment uses one setup per profile, the same messages, leaf schedule and quorum, with three blocks of four conditions permuted within each block. Scheme order (ASPEN, coded, Haystack, R2) is fixed. Each independent loopback TCP link waits $\mathrm{RTT}/2+8B/R$ seconds for $B$ bytes (including its relay frame) at $R$ bits/s after transfer; all concurrent links finish before computation resumes. Table~\ref{tab:exp-net-range} reports the observed ranges. The setting models independent links, not a shared uplink or WAN; three observations per condition cannot establish statistical superiority.
+\begin{table}[!htbp]
+\caption{New H5 resident emulation: median [min, max] ms. Three observations per condition. RTT ms / Mbit/s per link.}\label{tab:exp-net-range}
+\centering\scriptsize\setlength{\tabcolsep}{1.2pt}
+\begin{tabular}{@{}lrrrr@{}}\toprule Profile&Local&20/100&80/100&200/20\\\midrule
+\input{tables/network-range}
+\end{tabular}
+\end{table}
+
+\paragraph{Functional validation.} The demand and network campaigns produced 242 signatures checked by separate Python LMS verification and altered-message rejection. Targeted tests demonstrated identical signatures from different eligible quorums, distinct receipt and opening quorums in R2, mixed receipt requests, individual invalid-opening rejection and cached/direct agreement. Durable authorization and repository rejection tests exercise the prototype's modeled state interface; physical rollback, power-loss safety, erasure and side-channel resistance are outside the evaluation. The Python verifier is separate from the Rust implementation, not a third-party LMS product. The accompanying source artifact contains raw measurements, extended campaigns, test logs and reproduction instructions.

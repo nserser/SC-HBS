@@ -1,0 +1,5 @@
+    Checking schbs-core v0.1.0 (/mnt/data/codedwork/schbs-r2-v0.2/crates/schbs-core)
+    Checking schbs-r2 v0.2.0 (/mnt/data/codedwork/schbs-r2-v0.2/crates/schbs-r2)
+    Checking schbs-coded v0.3.0 (/mnt/data/codedwork/schbs-r2-v0.2/crates/schbs-coded)
+    Checking schbs-cli v0.1.0 (/mnt/data/codedwork/schbs-r2-v0.2/crates/schbs-cli)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 2.68s

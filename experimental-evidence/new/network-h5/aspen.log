@@ -1,0 +1,14 @@
+SETUP aspen-stream {'setup_ms': 571.099545, 'setup_workers': 4, 'dealer_rss_kib': 12948, 'public_bytes': 75002, 'public_allocated_bytes': 143360, 'private_bytes_initial': 41822880, 'private_allocated_initial': 42270720}
+TRIAL aspen-stream None 0 38.64
+TRIAL aspen-stream 80 1 165.86
+TRIAL aspen-stream 20 2 89.27
+TRIAL aspen-stream 200 3 268.31
+TRIAL aspen-stream 200 4 308.68
+TRIAL aspen-stream 20 5 86.14
+TRIAL aspen-stream None 6 30.52
+TRIAL aspen-stream 80 7 140.71
+TRIAL aspen-stream 200 8 266.27
+TRIAL aspen-stream 80 9 141.95
+TRIAL aspen-stream None 10 36.3
+TRIAL aspen-stream 20 31 72.65
+PASS aspen-stream 12

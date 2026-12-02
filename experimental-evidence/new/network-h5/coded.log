@@ -1,0 +1,14 @@
+SETUP coded {'setup_ms': 3897.853053, 'setup_workers': 4, 'dealer_rss_kib': 15632, 'public_bytes': 24655064, 'public_allocated_bytes': 24784896, 'private_bytes_initial': 332000, 'private_allocated_initial': 655360}
+TRIAL coded None 0 65.73
+TRIAL coded 80 1 205.48
+TRIAL coded 20 2 122.2
+TRIAL coded 200 3 312.59
+TRIAL coded 200 4 350.93
+TRIAL coded 20 5 117.79
+TRIAL coded None 6 67.54
+TRIAL coded 80 7 176.52
+TRIAL coded 200 8 302.62
+TRIAL coded 80 9 186.5
+TRIAL coded None 10 69.16
+TRIAL coded 20 31 115.59
+PASS coded 12
